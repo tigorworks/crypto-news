@@ -1,0 +1,1527 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-30T04:21:40Z",
+  "generated_at_wib": "30 November 2026, 11:21 WIB",
+  "run_type": "pagi",
+  "data_quality": {
+    "sources_ok": 13,
+    "sources_total": 13,
+    "skor_berbobot": 100.0,
+    "failed_sources": [],
+    "confidence": "baik",
+    "llm_cost_usd": 0.21785,
+    "llm_token_masuk": 72548,
+    "llm_token_keluar": 22806,
+    "llm_token_total": 95354,
+    "durasi_detik": 352.9,
+    "berita_corong": {
+      "terkumpul": 1228,
+      "segar": 201,
+      "unik": 199,
+      "kandidat_llm": 54,
+      "dipakai": 17
+    },
+    "catatan": [
+      "Riset berita tambahan: Bitcoin ETF outflows today; Tether USDT liquidity crunch; Bitcoin whale accumulation data; crypto exchange stablecoin reserves; Fed balance sheet crypto impact; SEC Bitcoin ETF investigation",
+      "Feed gagal: bitcoinist.com"
+    ]
+  },
+  "price": {
+    "last": 60375.3,
+    "change_24h_pct": 1.78,
+    "high_24h": 60999.2,
+    "low_24h": 58240.2,
+    "volume_24h": 328173162.0558576
+  },
+  "price_series": [
+    {
+      "t": 1790899200000,
+      "c": 84518.9
+    },
+    {
+      "t": 1790985600000,
+      "c": 84754.9
+    },
+    {
+      "t": 1791072000000,
+      "c": 86525.1
+    },
+    {
+      "t": 1791158400000,
+      "c": 85759.7
+    },
+    {
+      "t": 1791244800000,
+      "c": 85553.9
+    },
+    {
+      "t": 1791331200000,
+      "c": 83323.0
+    },
+    {
+      "t": 1791417600000,
+      "c": 81760.0
+    },
+    {
+      "t": 1791504000000,
+      "c": 82626.6
+    },
+    {
+      "t": 1791590400000,
+      "c": 82985.1
+    },
+    {
+      "t": 1791676800000,
+      "c": 83760.4
+    },
+    {
+      "t": 1791763200000,
+      "c": 81853.1
+    },
+    {
+      "t": 1791849600000,
+      "c": 83172.2
+    },
+    {
+      "t": 1791936000000,
+      "c": 81682.6
+    },
+    {
+      "t": 1792022400000,
+      "c": 82232.4
+    },
+    {
+      "t": 1792108800000,
+      "c": 81617.5
+    },
+    {
+      "t": 1792195200000,
+      "c": 81489.4
+    },
+    {
+      "t": 1792281600000,
+      "c": 82109.3
+    },
+    {
+      "t": 1792368000000,
+      "c": 81943.8
+    },
+    {
+      "t": 1792454400000,
+      "c": 83026.9
+    },
+    {
+      "t": 1792540800000,
+      "c": 84097.6
+    },
+    {
+      "t": 1792627200000,
+      "c": 81417.0
+    },
+    {
+      "t": 1792713600000,
+      "c": 81188.2
+    },
+    {
+      "t": 1792800000000,
+      "c": 80880.9
+    },
+    {
+      "t": 1792886400000,
+      "c": 80157.0
+    },
+    {
+      "t": 1792972800000,
+      "c": 80146.0
+    },
+    {
+      "t": 1793059200000,
+      "c": 80907.5
+    },
+    {
+      "t": 1793145600000,
+      "c": 81350.9
+    },
+    {
+      "t": 1793232000000,
+      "c": 78007.2
+    },
+    {
+      "t": 1793318400000,
+      "c": 77306.1
+    },
+    {
+      "t": 1793404800000,
+      "c": 77532.2
+    },
+    {
+      "t": 1793491200000,
+      "c": 78342.5
+    },
+    {
+      "t": 1793577600000,
+      "c": 76809.0
+    },
+    {
+      "t": 1793664000000,
+      "c": 77454.2
+    },
+    {
+      "t": 1793750400000,
+      "c": 80508.0
+    },
+    {
+      "t": 1793836800000,
+      "c": 76087.4
+    },
+    {
+      "t": 1793923200000,
+      "c": 75848.1
+    },
+    {
+      "t": 1794009600000,
+      "c": 75868.0
+    },
+    {
+      "t": 1794096000000,
+      "c": 74846.4
+    },
+    {
+      "t": 1794182400000,
+      "c": 75361.9
+    },
+    {
+      "t": 1794268800000,
+      "c": 73795.8
+    },
+    {
+      "t": 1794355200000,
+      "c": 74018.6
+    },
+    {
+      "t": 1794441600000,
+      "c": 71461.0
+    },
+    {
+      "t": 1794528000000,
+      "c": 68311.1
+    },
+    {
+      "t": 1794614400000,
+      "c": 64155.0
+    },
+    {
+      "t": 1794700800000,
+      "c": 65348.3
+    },
+    {
+      "t": 1794787200000,
+      "c": 64879.4
+    },
+    {
+      "t": 1794873600000,
+      "c": 64947.8
+    },
+    {
+      "t": 1794960000000,
+      "c": 63070.6
+    },
+    {
+      "t": 1795046400000,
+      "c": 61984.8
+    },
+    {
+      "t": 1795132800000,
+      "c": 58952.7
+    },
+    {
+      "t": 1795219200000,
+      "c": 60213.4
+    },
+    {
+      "t": 1795305600000,
+      "c": 61268.8
+    },
+    {
+      "t": 1795392000000,
+      "c": 61272.8
+    },
+    {
+      "t": 1795478400000,
+      "c": 59827.3
+    },
+    {
+      "t": 1795564800000,
+      "c": 60458.1
+    },
+    {
+      "t": 1795651200000,
+      "c": 60574.4
+    },
+    {
+      "t": 1795737600000,
+      "c": 59922.9
+    },
+    {
+      "t": 1795824000000,
+      "c": 59374.2
+    },
+    {
+      "t": 1795910400000,
+      "c": 60009.0
+    },
+    {
+      "t": 1795996800000,
+      "c": 60375.2
+    }
+  ],
+  "technical": {
+    "1d": {
+      "harga": 60375.2,
+      "tren": {
+        "ema20": 63636.92,
+        "ema50": 69843.04,
+        "ema100": 72575.88,
+        "ema200": 72569.86,
+        "posisi": {
+          "ema20": "di_bawah",
+          "ema50": "di_bawah",
+          "ema100": "di_bawah",
+          "ema200": "di_bawah"
+        },
+        "cross_50_200": null,
+        "cross_20_50": null,
+        "struktur": "turun"
+      },
+      "momentum": {
+        "rsi": 30.6,
+        "rsi_zona": "netral",
+        "macd": -3941.92,
+        "macd_signal": -4290.04,
+        "macd_histogram": 348.12,
+        "macd_arah": "menguat",
+        "stoch_rsi_k": 93.4,
+        "stoch_rsi_d": 91.0,
+        "divergensi_rsi": null
+      },
+      "volatilitas": {
+        "bb_atas": 71113.17,
+        "bb_tengah": 63021.27,
+        "bb_bawah": 54929.37,
+        "bb_bandwidth": 25.68,
+        "bb_squeeze": false,
+        "posisi_dalam_band": "dalam",
+        "atr": 2745.1,
+        "atr_pct": 4.55
+      },
+      "volume": {
+        "terakhir": 58797939.0,
+        "rata_20": 631744268.0,
+        "rasio_vs_rata": 0.09,
+        "kelengkapan": 0.178,
+        "parsial": true,
+        "obv": -8554914437.0,
+        "obv_arah": "naik",
+        "obv_arah_tanpa_candle_berjalan": true,
+        "vwap_harian": 60223.53,
+        "vwap_harian_parsial": true
+      },
+      "level": {
+        "support": [
+          59111.2,
+          57959.7,
+          55134.0
+        ],
+        "resistance": [
+          62395.15,
+          64706.3,
+          65490.3
+        ],
+        "high": 87399.0,
+        "low": 55134.0,
+        "fib_236": 79784.46,
+        "fib_382": 75073.77,
+        "fib_500": 71266.5,
+        "fib_618": 67459.23,
+        "fib_786": 62038.71,
+        "pivot": {
+          "pivot": 59749.47,
+          "r1": 61258.73,
+          "r2": 62508.47,
+          "s1": 58499.73,
+          "s2": 56990.47
+        }
+      }
+    },
+    "key_levels": {
+      "support": [
+        59111.2,
+        57959.7,
+        55134.0
+      ],
+      "resistance": [
+        62395.15,
+        64706.3,
+        65490.3
+      ],
+      "invalidasi_naik": 57738.65,
+      "invalidasi_turun": 63767.7
+    },
+    "oi_price_signal": "long_buildup",
+    "oi_price_interpretasi": "Harga naik dengan open interest bertambah: posisi long baru masuk.",
+    "oi_change_pct": 0.4,
+    "sinyal_palsu": [],
+    "pergerakan_24j": {
+      "arah": "naik",
+      "perubahan_pct": 1.78,
+      "besaran": "tipis",
+      "atr_harian_pct": 4.55,
+      "jenis": "long_baru",
+      "jenis_ringkas": "long baru",
+      "jenis_arti": "Harga naik karena ada posisi long baru yang masuk dan bertahan, bukan sekadar short yang ditutup. Kenaikan seperti ini punya penopang yang lebih kuat.",
+      "perubahan_oi_pct": 0.4,
+      "volume_rasio_vs_rata": null,
+      "volume_konfirmasi": null,
+      "pendorong": "posisi_derivatif",
+      "berita_pendukung": [],
+      "berita_berlawanan": [
+        "ETF Bitcoin AS Pecahkan Rekor Outflow Bulanan dengan Keluaran $5,5 Miliar di November",
+        "ETF spot Bitcoin mendekati outflow bersih $5,5 miliar di November, terbesar sejak peluncuran",
+        "Harga Bitcoin Hadapi Kerugian 20% di November Seiring Analis Pertanyakan Penjualan Pajak"
+      ],
+      "ringkas": "Harga naik 1,78% dalam 24 jam — pergerakan tipis. Harga naik karena ada posisi long baru yang masuk dan bertahan, bukan sekadar short yang ditutup. Kenaikan seperti ini punya penopang yang lebih kuat. Tidak ada berita berdampak kuat yang searah dengan pergerakan ini."
+    }
+  },
+  "market": {
+    "funding_rate": 4.8e-07,
+    "open_interest": 13726.97,
+    "funding_persisten_jam": 56,
+    "funding_rata_7h_pct": 0.004,
+    "fear_greed": {
+      "value": 19,
+      "label": "Ketakutan Ekstrem",
+      "previous": 11
+    },
+    "hashrate": 989.93,
+    "difficulty": 145088938867954.3,
+    "fee_fastest_sat_vb": 1,
+    "fee_hour_sat_vb": 1,
+    "etf_flow_usd": -389000000.0,
+    "etf_flow_date": "27 Nov 2026",
+    "etf_flow_sumber": "Farside",
+    "etf_flow_verifikasi": {
+      "status": "tanpa_pembanding"
+    },
+    "etf_flow_kedaluwarsa": false,
+    "btc_dominance_pct": 58.7,
+    "likuidasi_long_usd": 3742801.0,
+    "likuidasi_short_usd": 4469828.0,
+    "likuidasi_total_usd": 8212630.0,
+    "likuidasi_jumlah_order": 500,
+    "likuidasi_sisi_dominan": "seimbang",
+    "likuidasi_terbesar": {
+      "nilai_usd": 1260996.0,
+      "sisi": "long"
+    },
+    "likuidasi_cakupan_jam": 5.1,
+    "likuidasi_sumber": "OKX BTC-USDT-SWAP"
+  },
+  "macro": {
+    "dxy": 104.16,
+    "ust10y": 4.94,
+    "wti": 83.96,
+    "gold": 3698.3,
+    "nasdaq": 24129.5,
+    "sp500": 7297.49,
+    "vix": 23.81,
+    "usdjpy": 159.48,
+    "dxy_change_pct": 0.14,
+    "ust10y_change_pct": 1.82,
+    "wti_change_pct": 1.06,
+    "gold_change_pct": 1.61,
+    "nasdaq_change_pct": 2.31,
+    "sp500_change_pct": 1.6,
+    "vix_change_pct": -11.16,
+    "usdjpy_change_pct": 0.12,
+    "fed_balance_sheet": 6732044000000.0,
+    "m2": 23532800000000.0
+  },
+  "whale": {
+    "whale_long_pct": 65.46,
+    "whale_short_pct": 34.54,
+    "whale_ratio": 1.895,
+    "whale_tren_long_pp": 0.67,
+    "ritel_long_pct": 73.39,
+    "ritel_short_pct": 26.61,
+    "ritel_ratio": 2.757,
+    "ritel_tren_long_pp": 1.23,
+    "divergensi": -7.93,
+    "divergensi_label": "selaras",
+    "taker_buy_sell_ratio": 0.669,
+    "taker_tren": "seimbang",
+    "periode": "1h",
+    "jam_dipantau": 24,
+    "sumber_whale": "okx",
+    "sumber_ritel": "okx"
+  },
+  "options": {
+    "dvol": 54.03,
+    "dvol_perubahan_7h_pp": -1.4,
+    "dvol_min_7h": 48.56,
+    "dvol_maks_7h": 56.06,
+    "put_call_ratio_oi": 0.813,
+    "oi_call_btc": 190817.7,
+    "oi_put_btc": 155039.5,
+    "iv_atm_call": 57.57,
+    "iv_atm_put": 57.57,
+    "skew_put_call": 0.0,
+    "max_pain_expiry_terdekat": 60000.0,
+    "expiry_terdekat": "2026-11-30T08:00:00Z",
+    "expiry_oi_terbesar": "2026-12-25T08:00:00Z",
+    "oi_pada_expiry_terbesar_btc": 168399.1,
+    "harga_dasar_deribit": 61180.08,
+    "realized_vol_30hari_pct": 46.15,
+    "iv_rv_ratio": 1.17
+  },
+  "onchain": {
+    "metrik_tersedia": [
+      "CapMVRVCur",
+      "AdrActCnt",
+      "SplyCur",
+      "CapMrktCurUSD"
+    ],
+    "mvrv": 1.127,
+    "alamat_aktif": 584410,
+    "pasokan_beredar": 20119039,
+    "market_cap_usd": 1200605225332,
+    "mvrv_perubahan_30hari_pct": -21.35,
+    "alamat_aktif_perubahan_30hari_pct": -0.75,
+    "pasokan_beredar_perubahan_30hari_pct": 0.06,
+    "market_cap_usd_perubahan_30hari_pct": -22.85,
+    "mvrv_zona": "wajar"
+  },
+  "flows": {
+    "harga_coinbase": 60301.94,
+    "premium_coinbase_usd": -73.36,
+    "premium_coinbase_pct": -0.1215,
+    "premium_coinbase_label": "tekanan jual dari sisi AS",
+    "stablecoin_cap_usd": 242957345804.0,
+    "stablecoin_perubahan_24j_usd": -197218489.0,
+    "stablecoin_perubahan_24j_pct": -0.081,
+    "stablecoin_rincian": {
+      "tether": 173592606732.0,
+      "usd-coin": 69364739072.0
+    }
+  },
+  "news": [
+    {
+      "id": "7b347c88a967",
+      "judul": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "judul_id": "ETF Bitcoin AS Pecahkan Rekor Outflow Bulanan dengan Keluaran $5,5 Miliar di November",
+      "ringkasan_id": "ETF spot Bitcoin AS telah kehilangan sekitar $5,5 miliar pada November, melampaui rekor Juni sebesar $4,51 miliar, setelah delapan hari berturut-turut mengalami outflow.",
+      "sumber": "Decrypt",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "waktu_utc": "2026-11-29T17:01:02Z",
+      "kategori": "etf",
+      "relevansi_btc": 90,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "ETF Bitcoin AS mengalami outflow besar-besaran -> penjualan aset Bitcoin oleh penyedia ETF meningkat -> tekanan jual langsung di pasar spot Bitcoin.",
+      "entitas": [
+        "U.S. spot Bitcoin ETFs"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.95,
+      "catatan_reaksi": "Harga bergerak berlawanan dengan sentimen berita."
+    },
+    {
+      "id": "25f0cc1f103b",
+      "judul": "Bitcoin spot ETFs near $5.5 billion in November net outflows, biggest since launch - 디지털투데이",
+      "judul_id": "ETF spot Bitcoin mendekati outflow bersih $5,5 miliar di November, terbesar sejak peluncuran",
+      "ringkasan_id": "ETF spot Bitcoin mendekati outflow bersih $5,5 miliar di November, yang merupakan yang terbesar sejak peluncurannya.",
+      "sumber": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRUxrQXI2Q3h5U242V2IxRk14MXNqTFpPWU00ZGVGVzlObUtfb1UySVV5enl6WUVaOWtlcjdqUXVXck5xMC1yOVNqQkJ3WHVwbUl6YVJfZGtYb19jdG9nNGpORUs4UkFBWkozSGZXQmNVM3l6ZDR6WlA0bXBzMmc5UXVGOFVaTTc3ZXo1cDJEWFJNWW5PM0FKQUwzbnBZQ2RhZmROOHd6TmdhYWt1UHV4bTl2QlcyMUJZWng0QVNWbw?oc=5",
+      "waktu_utc": "2026-11-29T23:49:37Z",
+      "kategori": "etf",
+      "relevansi_btc": 90,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "ETF spot Bitcoin mengalami net outflow terbesar sejak peluncuran -> permintaan institusional bersih terhadap Bitcoin melalui ETF berkurang -> tekanan pada harga Bitcoin.",
+      "entitas": [
+        "Bitcoin spot ETFs"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.31,
+      "catatan_reaksi": "Harga bergerak berlawanan dengan sentimen berita."
+    },
+    {
+      "id": "35da6f65c515",
+      "judul": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000",
+      "judul_id": "Penjualan ETF BlackRock Bisa Jadi Penyebab Harga Bitcoin Bertahan di Bawah $60.000",
+      "ringkasan_id": "ETF spot Bitcoin AS kehilangan rekor $5,78 miliar pada November karena pemegang jangka panjang mengirim lebih banyak BTC ke bursa.",
+      "sumber": "BeInCrypto",
+      "url": "https://beincrypto.com/blackrock-bitcoin-etf-record-outflows-november-2026/",
+      "waktu_utc": "2026-11-29T23:14:46Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": null,
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "ETF spot Bitcoin kehilangan rekor $5.78 miliar -> penjualan oleh pemegang jangka panjang mengirim lebih banyak BTC ke bursa -> pasokan Bitcoin yang dijual meningkat.",
+      "entitas": [
+        "BlackRock",
+        "US spot Bitcoin ETFs"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "opini",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "2ec3a0cbe83e",
+      "judul": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+      "judul_id": "Harga Bitcoin Hadapi Kerugian 20% di November Seiring Analis Pertanyakan Penjualan Pajak",
+      "ringkasan_id": "BTC menghadapi kerugian November melebihi 20% karena outflow ETF mencapai $5,78B, dengan analis mempertimbangkan tax-loss harvesting dan tekanan ekonomi yang lebih luas.",
+      "sumber": "Bitcoin News",
+      "url": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
+      "waktu_utc": "2026-11-29T23:30:38Z",
+      "kategori": "etf",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": null,
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Outflow ETF mencapai $5.78 miliar -> investor institusional mengurangi eksposur -> penjualan Bitcoin di pasar meningkat.",
+      "entitas": [
+        "BTC",
+        "ETF"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.31,
+      "catatan_reaksi": "Harga bergerak berlawanan dengan sentimen berita."
+    },
+    {
+      "id": "ee74745c59bd",
+      "judul": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+      "judul_id": "Harga Bitcoin: $257 Juta dalam Likuidasi Short Berisiko di Atas $59.900",
+      "ringkasan_id": "Peta Hyperliquid Ironflow tanggal 29 November menunjukkan $256,74 juta dalam potensi likuidasi short di atas harga referensi $59.666, dengan eksposur lebih besar di bawahnya.",
+      "sumber": "NewsBTC",
+      "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
+      "waktu_utc": "2026-11-29T15:13:17Z",
+      "kategori": "onchain",
+      "relevansi_btc": 65,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "langsung",
+      "status_kepastian": null,
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Peta likuidasi menunjukkan $256.74 juta short liquidations berisiko di atas $59,666 -> jika harga naik ke level tersebut, pemaksa likuidasi short dapat mendorong kenaikan harga lebih lanjut.",
+      "entitas": [
+        "Ironflow"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "c23315c74760",
+      "judul": "Bitcoin Whale Flips Bullish With $75 Million Bet",
+      "judul_id": "Bitcoin Whale Berubah Bullish dengan Taruhan $75 Juta",
+      "ringkasan_id": "Trader Bitcoin AguilaTrades menutup posisi short dengan kerugian $940.000 dan langsung bertaruh $74,79 juta untuk rebound, menurut analis on-chain EmberCN.",
+      "sumber": "U.Today - IT, AI and Fintech Daily News for You Today",
+      "url": "https://u.today/bitcoin-whale-flips-bullish-with-75-million-bet",
+      "waktu_utc": "2026-11-29T19:01:12Z",
+      "kategori": "onchain",
+      "relevansi_btc": 60,
+      "sentimen": "bullish",
+      "kekuatan": 2,
+      "horizon": "langsung",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "AguilaTrades",
+        "EmberCN"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "074a96532804",
+      "judul": "Over $317 million in crypto positions liquidated in 24 hours",
+      "judul_id": "Posisi Crypto Senilai Lebih dari $317 Juta Dilikuidasi dalam 24 Jam",
+      "ringkasan_id": "Likuidasi ini menyoroti risiko trading dengan leverage dan menekankan perlunya manajemen posisi dan margin yang hati-hati di pasar yang volatil.",
+      "sumber": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/crypto-liquidations-317-million-24-hours/",
+      "waktu_utc": "2026-11-29T22:05:55Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 55,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "16c89ef6b955",
+      "judul": "US bitcoin ETFs lose a record $5.78 billion in November as outflows run eight sessions and bitcoin slips below $60,000 - CEO Economy",
+      "judul_id": "ETF Bitcoin AS Kehilangan Rekor $5,78 Miliar pada November Saat Outflow Berlanjut dan Bitcoin Tembus $60.000",
+      "ringkasan_id": "ETF Bitcoin AS kehilangan rekor $5,78 miliar pada November karena outflow berjalan delapan sesi dan bitcoin jatuh di bawah $60.000.",
+      "sumber": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVhLMUF6eWZ6b2FUQzBwZGtxVWxlT2pQVWt2NFBXMldLX08wcHZOa01oWllPYmdOUmhWX1o0a3BPbGdaUEtFazk2R3RZODB0bk00bEUyZFpKVWVUSzctNzFxX0JOZ0lnMVYwWWFxemwyaC16WDV2TjFLQnl1MzZ1VUVOSm96dUV0Z3Fudg?oc=5",
+      "waktu_utc": "2026-11-29T11:02:00Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "likuiditas",
+      "mekanisme": "ETF Bitcoin AS kehilangan rekor $5.78 miliar -> likuiditas keluar dari pasar Bitcoin melalui ETF -> tekanan jual di pasar sekunder meningkat.",
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.22,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "a6f6c8ba0b0e",
+      "judul": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
+      "judul_id": "Indeks Fear and Greed Crypto Sentuh 11 Saat 'Ketakutan Ekstrem' Masuk Hari ke-17 Berturut-turut",
+      "ringkasan_id": "Pasar crypto mencatat 17 hari berturut-turut ketakutan ekstrem saat bitcoin diperdagangkan di dekat $60K dan outflow ETF November mencapai level rekor.",
+      "sumber": "Bitcoin News",
+      "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
+      "waktu_utc": "2026-11-29T19:30:24Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 70,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Indeks Fear and Greed berada di 'extreme fear' selama 17 hari -> sentimen pasar negatif -> investor cenderung menghindari aset berisiko tinggi termasuk Bitcoin.",
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "d9531b91e298",
+      "judul": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin",
+      "judul_id": "MicroStrategy Hadapi Sell-Off $1 Miliar, Tapi Saylor Incar Bitcoin Lagi",
+      "ringkasan_id": "Bitcoin tembus $60.000 saat Saylor mengisyaratkan pembelian, sementara penghapusan MSCI dari indeks mungkin memaksa penjualan MSTR senilai $1 miliar.",
+      "sumber": "BeInCrypto",
+      "url": "https://beincrypto.com/microstrategy-1-billion-sell-off-saylor-bitcoin-buy/",
+      "waktu_utc": "2026-11-29T17:17:02Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 70,
+      "sentimen": "netral",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": "belum_dikonfirmasi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Penghapusan MSTR dari indeks MSCI dapat memaksa penjualan $1 miliar -> penjualan saham MicroStrategy yang besar dapat memicu penjualan tidak langsung Bitcoin yang dipegangnya -> tekanan pada harga Bitcoin.",
+      "entitas": [
+        "MicroStrategy",
+        "Michael Saylor",
+        "MSCI"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.95,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "afd078e89540",
+      "judul": "Liquid Hackers Break 80-Day Silence, Send 10 BTC Through CoinJoin",
+      "judul_id": "Peretas Liquid Network Akhirnya Bergerak Lagi, Kirim 10 BTC Lewat CoinJoin",
+      "ringkasan_id": "Peretas di Liquid Network memindahkan 598,5 BTC yang mereka simpan sejak September, dengan 10 BTC dilacak masuk ke transaksi CoinJoin.",
+      "sumber": "U.Today - IT, AI and Fintech Daily News for You Today",
+      "url": "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin",
+      "waktu_utc": "2026-11-29T06:56:54Z",
+      "kategori": "peretasan",
+      "relevansi_btc": 45,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Liquid Network",
+        "Galaxy Digital"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "274c2a93224d",
+      "judul": "Has Bitcoin price bottomed as ETF outflows hit a record $5.78B? - Crypto News",
+      "judul_id": "Apakah Harga Bitcoin Sudah Capai Dasar Saat Arus Keluar ETF Pecahkan Rekor $5,78B?",
+      "ringkasan_id": "Artikel membahas apakah harga Bitcoin telah mencapai titik terendah menyusul arus keluar rekor dari ETF Bitcoin sebesar $5,78 miliar.",
+      "sumber": "Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZVFhhaGFhb2wwTC1semJpZFRoT3dva05pa20xMVdRQVB4Sm5rdlI1aWhfZkdxN3Vzam1nX2gwNXFPbFZFMmpNNW80alVsT2IzVEdsWUVxbXhXT1pOZl9tNjNYMHVtTTE2QWx4cktn?oc=5",
+      "waktu_utc": "2026-11-29T08:03:02Z",
+      "kategori": "etf",
+      "relevansi_btc": 75,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": null,
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Outflow ETF mencapai rekor $5.78 miliar -> tekanan jual dari produk keuangan terstruktur meningkat -> tekanan pada harga Bitcoin.",
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.14,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "c684adc23aa8",
+      "judul": "‘The Dots Add Up’: Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
+      "judul_id": "'Semuanya Cocok': Saylor Beri Isyarat Pembelian Bitcoin Baru Saat Strategi Masih Rugi",
+      "ringkasan_id": "Michael Saylor memberi isyarat bahwa MicroStrategy mungkin telah membeli lebih banyak Bitcoin meski perusahaan masih menanggung kerugian belum terealisasi sekitar $13,2 miliar.",
+      "sumber": "Bitcoin News",
+      "url": "https://news.bitcoin.com/featured/the-dots-add-up-saylor-hints-at-fresh-bitcoin-buy-as-strategy-sits-underwater/",
+      "waktu_utc": "2026-11-29T16:20:31Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 60,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "belum_dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Michael Saylor",
+        "MicroStrategy"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "opini",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "27f115d3ef8f",
+      "judul": "bitcoin whales accumulate 121,000 btc during market downturn - NewzTodays",
+      "judul_id": "Paus Bitcoin Akumulasi 121.000 BTC Selama Penurunan Pasar",
+      "ringkasan_id": "Paus Bitcoin mengakumulasi 121.000 BTC selama periode penurunan pasar.",
+      "sumber": "NewzTodays",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNelJaZEJXdkw1OG1OZGExSmQ0Vk5YVHBsWWRYdjFqdHZXNEJ3OFQ2Y2JQaS1reFJqOUgwSjQ5aHROOTZuYWlHbnpPWUljZzhmcE9MLVRabkVzVl80b2xTcUhaZHZnclRiVnNXWVYyMF9kR1JSX05CTElxM2FTNlhZcDV1Yw?oc=5",
+      "waktu_utc": "2026-11-29T14:38:42Z",
+      "kategori": "onchain",
+      "relevansi_btc": 65,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": null,
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Paus Bitcoin mengakumulasi 121.000 BTC selama penurunan pasar -> permintaan beli dari pemain besar meningkat -> dapat memberikan dukungan pada harga Bitcoin.",
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "2ddd27f253fe",
+      "judul": "Bitcoin Whales Accumulate 121,117 BTC In Q4 As BTC Price Faces Technical Test - TronWeekly",
+      "judul_id": "Paus Bitcoin Akumulasi 121.117 BTC di Q4 Saat Harga BTC Hadapi Ujian Teknis",
+      "ringkasan_id": "Paus Bitcoin mengakumulasi 121.117 BTC pada kuartal keempat sementara harga BTC menghadapi ujian teknis.",
+      "sumber": "TronWeekly",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QMmI4QWYxWkp0aHM3Wm4ydzN4aEktZjNyR3l1NVpYYUFaRF90NE5Mam5XNFFTWDM5Rk40RFdMeW9JZjRqY09RV0o4cm5CVjhDdEZlY25oYXV6WGRxUENzZFNpNTJ3SmJnaERQaVpHeWlqUGczUjNsS3JZQTZ1dw?oc=5",
+      "waktu_utc": "2026-11-28T21:20:58Z",
+      "kategori": "onchain",
+      "relevansi_btc": 60,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": null,
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "32c9b47ac515",
+      "judul": "Bitcoin Price Prediction: Bitcoin Whales Bought 121,117 BTC During Q4’s 29% Drop - The Coin Republic",
+      "judul_id": "Prediksi Harga Bitcoin: Paus Bitcoin Beli 121.117 BTC Selama Penurunan 29% di Kuartal 4",
+      "ringkasan_id": "Artikel melaporkan bahwa paus Bitcoin membeli 121.117 BTC selama penurunan harga 29% di kuartal keempat.",
+      "sumber": "The Coin Republic",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTE9QNnVNbmpERmpZdnM4cUFROElqVjVjcFZ4ZGRJbjZnTFVQQzhDeE5XWXFROHFRd0pzVllVbTVETVVNbnVPN2x3em1WMkI0RjdteFp0d2ZfaGNiNDVNM1NmZjgtY2ZaOWNfTFNJWHBjalJFQ1VNSmVSczB0Nmo1QU11dHllbGF3M3ZzbVBQbk5fX3pjOUhDVGpZSjVJUXJ6ZmZFTHZ5dFJYUXdzRzlNME9jRVlfSEFSNmlqVNIBwgFBVV95cUxQVERodi1kVkpHdU5OTURQYjhnWENqSHBPWkR1UmE0Rmpvd3IyZzdKc256dUdSTXE3cHE3d3BEOUFjVVItblVDeWlDaXdfOFFZdGI0RWREWFQ0V2NuallOVEExYW5XTlZtSHhmX0RqNmRBTFllUndva1Zydkh2Qk9aczl3a1BOcFZ1UHRjNjg2TS13cDl2MHNZaS0tOTE4VFNOZ1NNVXdvbm9TOTEtZHMydkdBUHlNdTM4TUk5SlYwQUtlQQ?oc=5",
+      "waktu_utc": "2026-11-28T17:34:22Z",
+      "kategori": "onchain",
+      "relevansi_btc": 60,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Bitcoin Whales"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "ddacaff10478",
+      "judul": "CFTC staff let exchanges count bitcoin, ether and stablecoins toward operating reserves, with 20% haircuts - CEO Economy",
+      "judul_id": "Staf CFTC Izinkan Bursa Hitung Bitcoin, Ether, dan Stablecoin Sebagai Cadangan Operasional, dengan Potongan 20%",
+      "ringkasan_id": "Staf CFTC mengeluarkan panduan yang mengizinkan bursa untuk memasukkan Bitcoin, Ether, dan stablecoin sebagai bagian dari cadangan operasional, dengan potongan nilai 20%.",
+      "sumber": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXg5MS0wMHBMSWN0WGR2Y25YMk53bE51b081em15bC15OXFtbS1xQ2d3NjlBRVBzaE5JVmdVZUd1cDNuNHpwWS1KYS1uTURMUWlpaDFEWjJlYVFaNUxlRE93a1NkT0pPeVZMYkFkQWoxTUFFcWphQmpoMUhTLS1GSmFtT003cDhGRGliNHlWdC1QMkVRdFE?oc=5",
+      "waktu_utc": "2026-11-29T11:01:00Z",
+      "kategori": "regulasi",
+      "relevansi_btc": 50,
+      "sentimen": "bullish",
+      "kekuatan": 2,
+      "horizon": "struktural",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "CFTC"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    }
+  ],
+  "statements": [
+    {
+      "id": "st06127a6f6c",
+      "tokoh": "Paul Krugman",
+      "kutipan": null,
+      "ringkasan": "Paul Krugman menganalisis kebijakan tarif Trump.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 4,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Kebijakan tarif yang diperluas dapat meningkatkan ketegangan perdagangan global, mengurangi pertumbuhan ekonomi, dan membuat investor menghindari aset berisiko seperti Bitcoin.",
+      "relevansi_btc": 80,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
+      "sumber": "Paul Krugman | Substack",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2026-11-29T11:31:03Z"
+    },
+    {
+      "id": "st416d7417fd",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump mengusulkan putaran baru tarif.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 4,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "likuiditas",
+      "mekanisme": "Kenaikan tarif dapat memperlambat ekonomi dan mengurangi likuiditas pasar, yang berdampak negatif pada aset berisiko seperti Bitcoin.",
+      "relevansi_btc": 80,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVQxUXk5ZEw4dlJrRy03Qk43TEg3NGlyOHBVMEFlcUpaRE9VM1pCZklQTENBSGsyMGlEUUJOR1JYTmNZa21FLVVPckJNQXRXSDFYYm1yRU5OVHZHZmhtejc3WDBlOWtGX1pHSkxGMEVvaW1USFVjZ0g0cGpHYjZubzR1TWhaUG9EYnZ2cTVYVmFBZzJCLVlrbGZYNWhJOWFVMUkxTXhRY20yLS1wc2t6Q19HVDJLTWRPdjN2QTVwa3ZOQ1BuMkJxV3lMeVdrM0dzNFE?oc=5",
+      "sumber": "The Motley Fool",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2026-11-28T19:12:17Z"
+    },
+    {
+      "id": "ste45708edf5",
+      "tokoh": "Hoskinson",
+      "kutipan": null,
+      "ringkasan": "Hoskinson memperingatkan industri kripto akan menghadapi penyelidikan pada 2027 terkait dugaan korupsi Trump.",
+      "topik": "regulasi",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 3,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "regulasi",
+      "mekanisme": "Peringatan tentang penyelidikan regulasi yang akan datang dapat meningkatkan ketidakpastian dan tekanan penjualan di pasar kripto.",
+      "relevansi_btc": 70,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Cd25nVTdTUGVMQW1xeGpHZktJMlk0UkJXTVNlOUVzVXM2SkYxX2RsRXF3a1o5SGlwSnR4ajloWGdwLWFJZEYtYTlfc0J2YjdhSko5UGZzY2ZiVE5BYzZtQlNnODlmZHVZVHh6aVVUQlFOZw?oc=5",
+      "sumber": "BeInCrypto",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2026-11-30T02:29:00Z"
+    }
+  ],
+  "aggregate": {
+    "sentiment_score": -46.3,
+    "sentiment_label": "bearish kuat",
+    "rasio_faktual": 0.82,
+    "jumlah_dinilai": 17,
+    "dominant_themes": [
+      "Outflow besar ETF Bitcoin AS dan tekanannya ke harga",
+      "Pantulan teknikal dari area jenuh jual dalam tren turun",
+      "Peran derivatif dan opsi dalam menahan BTC di sekitar $60.00"
+    ],
+    "narrative_shift": "Dibanding brief sebelumnya, narasi bergeser dari dominasi cerita 'jual paksa dan posisi jual baru' menuju fase di mana tekanan jual ETF yang ekstrem mulai tampak lebih banyak tercermin di harga, sementara pelaku derivatif mulai membangun long di area bawah. Indeks Fear & Greed yang naik dari 11 ke 19 dan munculnya tema adopsi/on-chain di samping ETF menunjukkan bahwa pasar mulai bergerak dari kepanikan murni menuju fase pencarian dasar, meski tren utama masih turun dan arus keluar ETF belum berb"
+  },
+  "calendar": [
+    {
+      "waktu_utc": "2026-11-30T07:29:00Z",
+      "waktu_wib": "30 Nov · 14:29 WIB",
+      "hari": "Senin",
+      "nama": "German Prelim CPI m/m (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 3.2,
+      "relevansi_kripto": 2,
+      "jalur": "Data inflasi Jerman -> mempengaruhi ekspektasi kebijakan ECB -> nilai tukar EUR/USD -> likuiditas dolar global -> aset berisiko seperti BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-11-30T14:30:00Z",
+      "waktu_wib": "30 Nov · 21:30 WIB",
+      "hari": "Senin",
+      "nama": "ECB President Lagarde Speaks (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 10.2,
+      "relevansi_kripto": 1,
+      "jalur": "Pidato Lagarde biasanya fokus pada kebijakan moneter zona Euro, yang memiliki jalur transmisi tidak langsung dan lemah ke pasar kripto.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-11-30T16:30:00Z",
+      "waktu_wib": "30 Nov · 23:30 WIB",
+      "hari": "Senin",
+      "nama": "ECB President Lagarde Speaks (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 12.2,
+      "relevansi_kripto": 1,
+      "jalur": "Pidato Lagarde biasanya fokus pada kebijakan moneter zona Euro, yang memiliki jalur transmisi tidak langsung dan lemah ke pasar kripto.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-01T10:00:00Z",
+      "waktu_wib": "1 Des · 17:00 WIB",
+      "hari": "Selasa",
+      "nama": "Core CPI Flash Estimate y/y (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 29.7,
+      "relevansi_kripto": 2,
+      "jalur": "Inflasi inti zona Euro -> ekspektasi kebijakan ECB -> nilai tukar EUR/USD -> likuiditas dolar global -> aset berisiko seperti BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-01T10:00:00Z",
+      "waktu_wib": "1 Des · 17:00 WIB",
+      "hari": "Selasa",
+      "nama": "CPI Flash Estimate y/y (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 29.7,
+      "relevansi_kripto": 2,
+      "jalur": "Inflasi headline zona Euro -> ekspektasi kebijakan ECB -> nilai tukar EUR/USD -> likuiditas dolar global -> aset berisiko seperti BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-01T15:00:00Z",
+      "waktu_wib": "1 Des · 22:00 WIB",
+      "hari": "Selasa",
+      "nama": "ISM Manufacturing PMI",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 34.7,
+      "relevansi_kripto": 3,
+      "jalur": "PMI manufaktur AS -> sinyal kesehatan ekonomi -> ekspektasi kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-01T15:00:00Z",
+      "waktu_wib": "1 Des · 22:00 WIB",
+      "hari": "Selasa",
+      "nama": "JOLTS Job Openings",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 34.7,
+      "relevansi_kripto": 3,
+      "jalur": "Lowongan kerja JOLTS -> sinyal ketatnya pasar tenaga kerja AS -> ekspektasi inflasi dan kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-02T08:40:00Z",
+      "waktu_wib": "2 Des · 15:40 WIB",
+      "hari": "Rabu",
+      "nama": "ECB President Lagarde Speaks (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 52.4,
+      "relevansi_kripto": 1,
+      "jalur": "Pidato Lagarde biasanya fokus pada kebijakan moneter zona Euro, yang memiliki jalur transmisi tidak langsung dan lemah ke pasar kripto.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-03T09:00:00Z",
+      "waktu_wib": "3 Des · 16:00 WIB",
+      "hari": "Kamis",
+      "nama": "ECB President Lagarde Speaks (EUR)",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 76.7,
+      "relevansi_kripto": 1,
+      "jalur": "Pidato Lagarde biasanya fokus pada kebijakan moneter zona Euro, yang memiliki jalur transmisi tidak langsung dan lemah ke pasar kripto.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-03T15:00:00Z",
+      "waktu_wib": "3 Des · 22:00 WIB",
+      "hari": "Kamis",
+      "nama": "ISM Services PMI",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 82.7,
+      "relevansi_kripto": 3,
+      "jalur": "PMI sektor jasa AS -> sinyal kesehatan ekonomi -> ekspektasi kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-04T13:30:00Z",
+      "waktu_wib": "4 Des · 20:30 WIB",
+      "hari": "Jumat",
+      "nama": "Average Hourly Earnings m/m",
+      "kategori": "ekonomi",
+      "dampak": "tinggi",
+      "perkiraan": false,
+      "jam_lagi": 105.2,
+      "relevansi_kripto": 4,
+      "jalur": "Pertumbuhan upah per jam -> sinyal tekanan inflasi dari tenaga kerja -> ekspektasi suku bunga Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-04T13:30:00Z",
+      "waktu_wib": "4 Des · 20:30 WIB",
+      "hari": "Jumat",
+      "nama": "Non-Farm Employment Change",
+      "kategori": "ekonomi",
+      "dampak": "tinggi",
+      "perkiraan": false,
+      "jam_lagi": 105.2,
+      "relevansi_kripto": 4,
+      "jalur": "Perubahan lapangan kerja non-pertanian -> sinyal kekuatan ekonomi dan inflasi -> ekspektasi kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-04T13:30:00Z",
+      "waktu_wib": "4 Des · 20:30 WIB",
+      "hari": "Jumat",
+      "nama": "Unemployment Rate",
+      "kategori": "ekonomi",
+      "dampak": "tinggi",
+      "perkiraan": false,
+      "jam_lagi": 105.2,
+      "relevansi_kripto": 4,
+      "jalur": "Tingkat pengangguran AS -> sinyal ketatnya pasar tenaga kerja -> ekspektasi inflasi dan kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-04T15:00:00Z",
+      "waktu_wib": "4 Des · 22:00 WIB",
+      "hari": "Jumat",
+      "nama": "Prelim UoM Consumer Sentiment",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 106.7,
+      "relevansi_kripto": 3,
+      "jalur": "Sentimen konsumen Michigan -> indikasi pengeluaran dan inflasi masa depan -> ekspektasi kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-04T15:00:00Z",
+      "waktu_wib": "4 Des · 22:00 WIB",
+      "hari": "Jumat",
+      "nama": "Prelim UoM Inflation Expectations",
+      "kategori": "ekonomi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 106.7,
+      "relevansi_kripto": 3,
+      "jalur": "Ekspektasi inflasi konsumen Michigan -> mempengaruhi perilaku dan ekspektasi pasar -> ekspektasi kebijakan Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-09T12:30:00Z",
+      "waktu_wib": "9 Des · 19:30 WIB",
+      "hari": "Rabu",
+      "nama": "Rilis CPI AS",
+      "kategori": "cpi",
+      "dampak": "tinggi",
+      "perkiraan": true,
+      "jam_lagi": 224.2,
+      "relevansi_kripto": 5,
+      "jalur": "Rilis CPI AS -> indikator inflasi utama -> ekspektasi jalur suku bunga Fed -> likuiditas dolar global -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-16T18:00:00Z",
+      "waktu_wib": "17 Des · 01:00 WIB",
+      "hari": "Kamis",
+      "nama": "Keputusan suku bunga FOMC",
+      "kategori": "fomc",
+      "dampak": "tinggi",
+      "perkiraan": false,
+      "jam_lagi": 397.7,
+      "relevansi_kripto": 5,
+      "jalur": "Keputusan suku bunga dan pandangan FOMC -> menentukan biaya modal dan selera risiko global -> aliran modal ke/dari aset berisiko seperti BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-25T08:00:00Z",
+      "waktu_wib": "25 Des · 15:00 WIB",
+      "hari": "Jumat",
+      "nama": "Expiry opsi bulanan Deribit",
+      "kategori": "opsi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 603.7,
+      "relevansi_kripto": 3,
+      "jalur": "Expiry opsi bulanan Deribit -> aktivitas hedging dan penutupan posisi oleh market maker -> kemungkinan tarikan harga menuju max pain -> volatilitas harga BTC.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2026-12-25T12:30:00Z",
+      "waktu_wib": "25 Des · 19:30 WIB",
+      "hari": "Jumat",
+      "nama": "Rilis PCE inti AS",
+      "kategori": "pce",
+      "dampak": "menengah",
+      "perkiraan": true,
+      "jam_lagi": 608.2,
+      "relevansi_kripto": 4,
+      "jalur": "Rilis PCE inti AS -> ukuran inflasi favorit Fed -> ekspektasi kebijakan moneter Fed -> likuiditas dolar -> aset berisiko termasuk BTC.",
+      "arah": "dua_arah"
+    }
+  ],
+  "conflicts": [
+    {
+      "tipe": "anomali_reaksi",
+      "keterangan": "Berita bearish berdampak besar (\"Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November\") diikuti pergerakan harga +0,95% pada jam berikutnya — berlawanan arah."
+    },
+    {
+      "tipe": "anomali_reaksi",
+      "keterangan": "Berita bearish berdampak besar (\"Bitcoin spot ETFs near $5.5 billion in November net outflows, biggest since laun\") diikuti pergerakan harga +0,31% pada jam berikutnya — berlawanan arah."
+    },
+    {
+      "tipe": "anomali_reaksi",
+      "keterangan": "Berita bearish berdampak besar (\"Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling\") diikuti pergerakan harga +0,31% pada jam berikutnya — berlawanan arah."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Beberapa berita ETF yang sangat bearish (outflow sekitar $5,5–$5,78 miliar dan kerugian November ~20%) justru diikuti kenaikan harga 0,31–0,95% pada jam berikutnya, berlawanan dengan arah yang diharapkan."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Stoch RSI harian sangat overbought (di atas 90) sementara RSI masih dekat area jenuh jual di sekitar 30, menandakan pantulan jangka pendek sudah jauh melampaui perbaikan tren yang sebenarnya masih lemah."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "OBV yang cenderung naik tidak sepenuhnya sejalan dengan tren harga yang masih turun, mengisyaratkan adanya akumulasi atau setidaknya tekanan jual yang tidak sebesar penurunan harga yang tampak."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Masuknya posisi long derivatif dan posisi ritel yang sangat condong ke long berlawanan dengan arus keluar ETF besar dan premi Coinbase yang negatif, sehingga sinyal dari pasar derivatif dan pasar spot institusional saling bertentangan."
+    }
+  ],
+  "diff_vs_previous": {
+    "tersedia": true,
+    "dibanding": "29 November 2026, 10:50 WIB",
+    "harga": {
+      "sekarang": 60375.3,
+      "sebelumnya": 59264.1,
+      "selisih": 1111.2,
+      "selisih_pct": 1.87
+    },
+    "sentimen": {
+      "sekarang": -46.3,
+      "sebelumnya": -45.4,
+      "selisih": -0.9,
+      "selisih_pct": 1.98
+    },
+    "funding_rate": {
+      "sekarang": 0.0,
+      "sebelumnya": -0.0,
+      "selisih": 1e-06,
+      "selisih_pct": -900.0
+    },
+    "fear_greed": {
+      "sekarang": 19,
+      "sebelumnya": 11,
+      "selisih": 8,
+      "selisih_pct": 72.73
+    },
+    "rsi_1d": {
+      "sekarang": 30.6,
+      "sebelumnya": 25.5,
+      "selisih": 5.1,
+      "selisih_pct": 20.0
+    },
+    "tema_baru": [
+      "Outflow besar ETF Bitcoin AS dan tekanannya ke harga",
+      "Pantulan teknikal dari area jenuh jual dalam tren turun",
+      "Peran derivatif dan opsi dalam menahan BTC di sekitar $60.00"
+    ],
+    "tema_hilang": [
+      "Arus keluar ETF Bitcoin AS yang besar dan beruntun",
+      "Pertarungan antara akumulasi paus dan kontraksi likuiditas s",
+      "Tekanan teknikal tren turun dengan posisi jual baru yang ter"
+    ],
+    "berita_baru": 17,
+    "ringkasan": [
+      "Harga naik 1,87% sejak brief sebelumnya.",
+      "Skor sentimen berita melemah dari -45 ke -46.",
+      "Fear & Greed naik 8 poin ke 19.",
+      "Tema baru muncul: Outflow besar ETF Bitcoin AS dan tekanannya ke harga, Pantulan teknikal dari area jenuh jual dalam tren turun, Peran derivatif dan opsi dalam menahan BTC di sekitar $60.00.",
+      "Tema yang mereda: Arus keluar ETF Bitcoin AS yang besar dan beruntun, Pertarungan antara akumulasi paus dan kontraksi likuiditas s, Tekanan teknikal tren turun dengan posisi jual baru yang ter.",
+      "17 berita baru masuk daftar pantauan."
+    ]
+  },
+  "ai": {
+    "narrative": "Bitcoin diperdagangkan sekitar $60.375, naik 1,78% dalam 24 jam terakhir, dengan rentang harian sempit di $58.240–$60.999. Harga saat ini berada sedikit di atas zona support dekat $59.111–$57.959 dan masih cukup jauh di bawah resistance awal $62.395–$64.706. Secara tren harian, BTC tetap berada di bawah seluruh EMA utama (20–200 hari), sehingga pantulan ini masih terjadi di dalam struktur turun.\n\nDalam 24 jam terakhir, BTC mencatat kenaikan tipis 1,78% yang terutama didorong oleh masuknya posisi long baru di derivatif, tercermin dari sinyal 'long buildup' dan kenaikan open interest sekitar 0,4%. Artinya, ada pembeli baru yang berani masuk di area bawah, bukan sekadar posisi jual yang ditutup. Namun volume candle harian sejauh ini hanya sekitar 9% dari rata-rata 20 hari dan masih parsial, sehingga daya tahan pantulan ini belum benar-benar terkonfirmasi. Kenaikan terjadi di tengah narasi ETF yang sangat negatif, sehingga lebih tampak sebagai pantulan teknikal dan derivatif daripada perubahan mendasar di sisi arus dana spot.\n\nPantulan kali ini terutama bersifat teknikal: harga memantul dari zona support $59.111–$57.959 dengan kondisi momentum yang sudah tertekan. RSI harian berada di sekitar 30,6 (mendekati area jenuh jual), sementara MACD masih negatif tetapi histogramnya mulai menguat, menandakan tekanan jual melemah. Di saat yang sama, Stoch RSI sudah sangat tinggi (K sekitar 93,4 dan D 91), sehingga pantulan jangka pendek ini cukup agresif dalam konteks tren turun. Kombinasi 'murah secara jangka pendek' dan support kuat memicu sebagian pelaku pasar masuk long, bukan lagi hanya menutup short.\n\nData derivatif menguatkan narasi ini. Open interest naik 0,4% dengan sinyal 'long buildup', sementara rasio pembelian-penjualan taker di sekitar 0,669 menunjukkan aliran agresor yang relatif seimbang. Dalam sekitar 5 jam terakhir, likuidasi total sekitar $8,21 juta cukup kecil dan seimbang ($4,47 juta short vs $3,74 juta long), sehingga kenaikan harga lebih tampak sebagai pembukaan posisi baru ketimbang penjualan paksa masif. Di opsi, volatilitas tersirat (DVOL) sekitar 54 dengan rasio IV/RV 1,17 dan level 'max pain' expiry terdekat di $60.000, sangat dekat dengan harga saat ini. Ini konsisten dengan tarikan harga ke sekitar $60.000 menjelang kedaluwarsa opsi, sebuah mekanisme yang sering menahan volatilitas berlebih.\n\nDi sisi berita, narasi besarnya justru negatif: ETF spot Bitcoin AS mencatat net outflow sekitar $5,5–$5,78 miliar sepanjang November, dengan delapan sesi beruntun arus keluar dan arus keluar harian sekitar $389 juta pada 27 November. Laporan tentang penurunan November yang mendekati 20% dan indeks Fear & Greed yang berada di 'ketakutan ekstrem' selama 17 hari seharusnya menjadi beban bagi harga. Namun beberapa judul ETF yang sangat bearish justru diikuti kenaikan harga sekitar 0,31–0,95% dalam satu jam berikutnya, mengisyaratkan bahwa banyak kabar buruk ETF ini sudah tercermin di harga dan tidak lagi memicu gelombang jual baru yang besar.\n\nLingkungan makro memberi latar belakang yang bercampur: indeks dolar (DXY) naik tipis 0,14% ke 104,16 dan yield US Treasury 10 tahun naik ke 4,94% (+1,82%), biasanya faktor penekan aset berisiko. Namun indeks saham teknologi Nasdaq justru menguat 2,31% dan S&P 500 naik 1,6%, sementara VIX turun 11,16% ke 23,81, menandakan perbaikan selera risiko di ekuitas. Di sisi lain, komentar Trump soal putaran baru tarif, analisis Krugman tentang kebijakan tarif, dan peringatan Hoskinson tentang potensi penyelidikan kripto 2027 menambah lapisan ketidakpastian jangka menengah. Secara keseluruhan, pantulan BTC hari ini lebih didorong dinamika teknikal dan derivatif di area jenuh jual, sementara tekanan mendasar dari ETF dan headline makro-regulasi tetap menjadi hambatan di latar belakang.\n\nData pendukung: Harga BTC naik 1,78% ke sekitar $60.375 dengan rentang harian $58.240–$60.999 dan volatilitas harian (ATR) sekitar 4,55% dari harga.; Open interest derivatif naik sekitar 0,4% dengan sinyal 'long buildup', sementara dalam ~5,1 jam terakhir terjadi likuidasi sekitar $4,47 juta short dan $3,74 juta long (total ~$8,21 juta).; Volume candle harian yang sedang berjalan sekitar $58,8 juta atau hanya 9% dari rata-rata 20 hari (~$631,7 juta), sehingga konfirmasi volume atas pantulan ini masih lemah.; ETF spot Bitcoin AS mencatat net outflow bulanan sekitar $5,5–$5,78 miliar pada November dan arus keluar harian sekitar $389 juta pada 27 November, rekor terbesar sejak peluncuran.\n\nZona support terdekat berada di sekitar $59.111 dan $57.959, dengan support lebih dalam di $55.134. Selama harga bertahan di atas kisaran $59.111–$57.959, skenario pantulan jangka pendek masih terbuka; penutupan harian yang jelas di bawah $57.959 akan memberi sinyal bahwa tren turun kembali menguat dengan risiko penurunan ke area $55.134. Level sekitar $57.738 menjadi batas penting: penembusan ke bawahnya akan banyak dipandang sebagai pembatalan skenario naik jangka pendek.\n\nDi sisi atas, resistance awal berada di $62.395, diikuti $64.706 dan $65.490. Area sekitar $63.767 adalah batas pembatalan awal untuk skenario turun: penutupan harian yang kuat di atas zona ini, disertai tembus EMA20, akan menandakan bahwa pelemahan tren turun mulai bergeser ke fase pemulihan yang lebih serius. Untuk sementara, harga yang terjepit antara support $59.000-an dan resistance $62.000–$64.000 mencerminkan pasar yang mencoba menyeimbangkan tekanan keluar ETF dengan pantulan teknikal dan posisi derivatif.\n\nYang perlu diwaspadai: Pantulan saat ini ditopang oleh posisi long derivatif baru dengan volume spot yang masih tipis, sementara ritel dan whale sama-sama condong ke sisi long (ritel sekitar 73,39% long, whale 65,46% long). Jika berita negatif baru muncul atau support $59.111–$57.959 jebol, kumpulan long yang relatif padat ini berpotensi berbalik menjadi sumber penjualan paksa tambahan. Premi Coinbase yang negatif (sekitar -$73) dan penurunan kecil kapitalisasi stablecoin harian (~$197 juta) juga mengisyaratkan bahwa dukungan permintaan spot dari sisi AS belum kuat.\n\nKe depan, rangkaian data makro seperti inflasi Jerman dan zona euro, ISM dan JOLTS AS, hingga laporan tenaga kerja AS (Non-Farm Payroll, tingkat pengangguran, dan pertumbuhan upah) berpotensi menggeser ekspektasi kebijakan bank sentral dan selera risiko global. Dalam konteks yield US 10 tahun yang sudah naik ke 4,94% dan wacana tarif baru, kejutan data yang 'terlalu panas' bisa memperkuat dolar dan menekan aset berisiko termasuk BTC. Sebaliknya, data yang lebih lemah bisa membantu, tetapi selama arus keluar ETF belum berbalik, kenaikan BTC berisiko tetap tertahan.\n\nKenaikan BTC di atas $60.000 saat ini lebih merupakan pantulan teknikal yang didorong posisi long baru di derivatif di area jenuh jual, sementara tren harian masih jelas turun dan arus keluar ETF tetap besar. Bagi investor jangka menengah, situasi ini lebih banyak memberi peta level dan konteks risiko — terutama zona support $59.000-an dan resistance $62.000–$64.000 — ketimbang sinyal untuk mengubah rencana secara drastis. Selama ETF belum berbalik arah dan volume spot belum menguat, pendekatan yang tenang dan disiplin pada skenario kedua arah tetap masuk akal.",
+    "bagian": {
+      "judul": "BTC bertahan di atas $60.000 meski ETF catat outflow rekor",
+      "posisi_harga": "Bitcoin diperdagangkan sekitar $60.375, naik 1,78% dalam 24 jam terakhir, dengan rentang harian sempit di $58.240–$60.999. Harga saat ini berada sedikit di atas zona support dekat $59.111–$57.959 dan masih cukup jauh di bawah resistance awal $62.395–$64.706. Secara tren harian, BTC tetap berada di bawah seluruh EMA utama (20–200 hari), sehingga pantulan ini masih terjadi di dalam struktur turun.",
+      "karakter_pergerakan": "Dalam 24 jam terakhir, BTC mencatat kenaikan tipis 1,78% yang terutama didorong oleh masuknya posisi long baru di derivatif, tercermin dari sinyal 'long buildup' dan kenaikan open interest sekitar 0,4%. Artinya, ada pembeli baru yang berani masuk di area bawah, bukan sekadar posisi jual yang ditutup. Namun volume candle harian sejauh ini hanya sekitar 9% dari rata-rata 20 hari dan masih parsial, sehingga daya tahan pantulan ini belum benar-benar terkonfirmasi. Kenaikan terjadi di tengah narasi ETF yang sangat negatif, sehingga lebih tampak sebagai pantulan teknikal dan derivatif daripada perubahan mendasar di sisi arus dana spot.",
+      "penyebab": "Pantulan kali ini terutama bersifat teknikal: harga memantul dari zona support $59.111–$57.959 dengan kondisi momentum yang sudah tertekan. RSI harian berada di sekitar 30,6 (mendekati area jenuh jual), sementara MACD masih negatif tetapi histogramnya mulai menguat, menandakan tekanan jual melemah. Di saat yang sama, Stoch RSI sudah sangat tinggi (K sekitar 93,4 dan D 91), sehingga pantulan jangka pendek ini cukup agresif dalam konteks tren turun. Kombinasi 'murah secara jangka pendek' dan support kuat memicu sebagian pelaku pasar masuk long, bukan lagi hanya menutup short.\n\nData derivatif menguatkan narasi ini. Open interest naik 0,4% dengan sinyal 'long buildup', sementara rasio pembelian-penjualan taker di sekitar 0,669 menunjukkan aliran agresor yang relatif seimbang. Dalam sekitar 5 jam terakhir, likuidasi total sekitar $8,21 juta cukup kecil dan seimbang ($4,47 juta short vs $3,74 juta long), sehingga kenaikan harga lebih tampak sebagai pembukaan posisi baru ketimbang penjualan paksa masif. Di opsi, volatilitas tersirat (DVOL) sekitar 54 dengan rasio IV/RV 1,17 dan level 'max pain' expiry terdekat di $60.000, sangat dekat dengan harga saat ini. Ini konsisten dengan tarikan harga ke sekitar $60.000 menjelang kedaluwarsa opsi, sebuah mekanisme yang sering menahan volatilitas berlebih.\n\nDi sisi berita, narasi besarnya justru negatif: ETF spot Bitcoin AS mencatat net outflow sekitar $5,5–$5,78 miliar sepanjang November, dengan delapan sesi beruntun arus keluar dan arus keluar harian sekitar $389 juta pada 27 November. Laporan tentang penurunan November yang mendekati 20% dan indeks Fear & Greed yang berada di 'ketakutan ekstrem' selama 17 hari seharusnya menjadi beban bagi harga. Namun beberapa judul ETF yang sangat bearish justru diikuti kenaikan harga sekitar 0,31–0,95% dalam satu jam berikutnya, mengisyaratkan bahwa banyak kabar buruk ETF ini sudah tercermin di harga dan tidak lagi memicu gelombang jual baru yang besar.\n\nLingkungan makro memberi latar belakang yang bercampur: indeks dolar (DXY) naik tipis 0,14% ke 104,16 dan yield US Treasury 10 tahun naik ke 4,94% (+1,82%), biasanya faktor penekan aset berisiko. Namun indeks saham teknologi Nasdaq justru menguat 2,31% dan S&P 500 naik 1,6%, sementara VIX turun 11,16% ke 23,81, menandakan perbaikan selera risiko di ekuitas. Di sisi lain, komentar Trump soal putaran baru tarif, analisis Krugman tentang kebijakan tarif, dan peringatan Hoskinson tentang potensi penyelidikan kripto 2027 menambah lapisan ketidakpastian jangka menengah. Secara keseluruhan, pantulan BTC hari ini lebih didorong dinamika teknikal dan derivatif di area jenuh jual, sementara tekanan mendasar dari ETF dan headline makro-regulasi tetap menjadi hambatan di latar belakang.",
+      "data_pendukung": [
+        "Harga BTC naik 1,78% ke sekitar $60.375 dengan rentang harian $58.240–$60.999 dan volatilitas harian (ATR) sekitar 4,55% dari harga.",
+        "Open interest derivatif naik sekitar 0,4% dengan sinyal 'long buildup', sementara dalam ~5,1 jam terakhir terjadi likuidasi sekitar $4,47 juta short dan $3,74 juta long (total ~$8,21 juta).",
+        "Volume candle harian yang sedang berjalan sekitar $58,8 juta atau hanya 9% dari rata-rata 20 hari (~$631,7 juta), sehingga konfirmasi volume atas pantulan ini masih lemah.",
+        "ETF spot Bitcoin AS mencatat net outflow bulanan sekitar $5,5–$5,78 miliar pada November dan arus keluar harian sekitar $389 juta pada 27 November, rekor terbesar sejak peluncuran."
+      ],
+      "peta_level": "Zona support terdekat berada di sekitar $59.111 dan $57.959, dengan support lebih dalam di $55.134. Selama harga bertahan di atas kisaran $59.111–$57.959, skenario pantulan jangka pendek masih terbuka; penutupan harian yang jelas di bawah $57.959 akan memberi sinyal bahwa tren turun kembali menguat dengan risiko penurunan ke area $55.134. Level sekitar $57.738 menjadi batas penting: penembusan ke bawahnya akan banyak dipandang sebagai pembatalan skenario naik jangka pendek.\n\nDi sisi atas, resistance awal berada di $62.395, diikuti $64.706 dan $65.490. Area sekitar $63.767 adalah batas pembatalan awal untuk skenario turun: penutupan harian yang kuat di atas zona ini, disertai tembus EMA20, akan menandakan bahwa pelemahan tren turun mulai bergeser ke fase pemulihan yang lebih serius. Untuk sementara, harga yang terjepit antara support $59.000-an dan resistance $62.000–$64.000 mencerminkan pasar yang mencoba menyeimbangkan tekanan keluar ETF dengan pantulan teknikal dan posisi derivatif.",
+      "yang_diwaspadai": "Pantulan saat ini ditopang oleh posisi long derivatif baru dengan volume spot yang masih tipis, sementara ritel dan whale sama-sama condong ke sisi long (ritel sekitar 73,39% long, whale 65,46% long). Jika berita negatif baru muncul atau support $59.111–$57.959 jebol, kumpulan long yang relatif padat ini berpotensi berbalik menjadi sumber penjualan paksa tambahan. Premi Coinbase yang negatif (sekitar -$73) dan penurunan kecil kapitalisasi stablecoin harian (~$197 juta) juga mengisyaratkan bahwa dukungan permintaan spot dari sisi AS belum kuat.\n\nKe depan, rangkaian data makro seperti inflasi Jerman dan zona euro, ISM dan JOLTS AS, hingga laporan tenaga kerja AS (Non-Farm Payroll, tingkat pengangguran, dan pertumbuhan upah) berpotensi menggeser ekspektasi kebijakan bank sentral dan selera risiko global. Dalam konteks yield US 10 tahun yang sudah naik ke 4,94% dan wacana tarif baru, kejutan data yang 'terlalu panas' bisa memperkuat dolar dan menekan aset berisiko termasuk BTC. Sebaliknya, data yang lebih lemah bisa membantu, tetapi selama arus keluar ETF belum berbalik, kenaikan BTC berisiko tetap tertahan.",
+      "kesimpulan": "Kenaikan BTC di atas $60.000 saat ini lebih merupakan pantulan teknikal yang didorong posisi long baru di derivatif di area jenuh jual, sementara tren harian masih jelas turun dan arus keluar ETF tetap besar. Bagi investor jangka menengah, situasi ini lebih banyak memberi peta level dan konteks risiko — terutama zona support $59.000-an dan resistance $62.000–$64.000 — ketimbang sinyal untuk mengubah rencana secara drastis. Selama ETF belum berbalik arah dan volume spot belum menguat, pendekatan yang tenang dan disiplin pada skenario kedua arah tetap masuk akal."
+    },
+    "narrative_singkat": "Bitcoin diperdagangkan sekitar $60.375, naik 1,78% dalam 24 jam terakhir, dengan rentang harian sempit di $58.240–$60.999. Harga saat ini berada sedikit di atas zona support dekat $59.111–$57.959 dan masih cukup jauh di bawah resistance awal $62.395–$64.706. Secara tren harian, BTC tetap berada di bawah seluruh EMA utama (20–200 hari), sehingga pantulan ini masih terjadi di dalam struktur turun.",
+    "penyebab_pergerakan": [
+      {
+        "faktor": "Masuknya posisi long derivatif di dekat zona support teknikal setelah fase jenuh jual",
+        "arah": "naik",
+        "keyakinan": "tinggi",
+        "dasar": "Harga naik 1,78% sementara open interest bertambah sekitar 0,4% dengan sinyal 'long buildup'; RSI harian berada di sekitar 30,6 dan harga memantul dari area support $59.111–$57.959, mengindikasikan pembukaan long baru di area yang dianggap murah secara jangka pendek."
+      },
+      {
+        "faktor": "Penyesuaian posisi opsi menjelang expiry dengan level 'max pain' di sekitar $60.000",
+        "arah": "naik",
+        "keyakinan": "sedang",
+        "dasar": "DVOL sekitar 54 dengan rasio IV/RV 1,17 dan level max pain expiry terdekat di $60.000, sangat dekat dengan harga spot sekitar $60.375, konsisten dengan tarikan harga ke area tersebut menjelang kedaluwarsa opsi."
+      },
+      {
+        "faktor": "Sentimen ketakutan ekstrem yang mendorong sebagian pelaku pasar mengambil posisi kontrarian",
+        "arah": "naik",
+        "keyakinan": "sedang",
+        "dasar": "Indeks Fear & Greed berada di 19 (ketakutan ekstrem) setelah sebelumnya di 11, dan pemberitaan menyebut 17 hari berturut-turut fase extreme fear; dalam lingkungan seperti ini, sebagian pelaku pasar cenderung mulai masuk saat harga dianggap terdiskon."
+      },
+      {
+        "faktor": "Arus keluar besar ETF spot Bitcoin AS dan penjualan terkait",
+        "arah": "turun",
+        "keyakinan": "tinggi",
+        "dasar": "Berbagai laporan menegaskan net outflow sekitar $5,5–$5,78 miliar sepanjang November dengan delapan sesi beruntun arus keluar dan arus keluar harian sekitar $389 juta pada 27 November, yang secara mekanis menambah pasokan jual dari sisi ETF."
+      },
+      {
+        "faktor": "Kekhawatiran atas tarif baru AS dan potensi tekanan regulasi kripto ke depan",
+        "arah": "turun",
+        "keyakinan": "sedang",
+        "dasar": "Pernyataan tentang usulan putaran baru tarif oleh Trump, analisis Krugman atas kebijakan tarif, dan peringatan Hoskinson soal kemungkinan penyelidikan kripto pada 2027 meningkatkan persepsi risiko kebijakan, yang cenderung mengurangi selera terhadap aset berisiko seperti BTC meski efek jangka pendek"
+      }
+    ],
+    "bagian_ditahan": [],
+    "tanda_editorial": [],
+    "teknikal": {
+      "ringkasan": "Tren harian tetap turun dengan harga masih berada jauh di bawah seluruh EMA utama, namun tekanan jual mulai menunjukkan tanda-tanda mereda. Momentum turun melemah dan ada pantulan yang didorong masuknya posisi long derivatif, meski belum cukup kuat untuk mengubah tren utama. Level support 59111–57959 menjadi zona penting untuk menilai apakah tekanan jual berlanjut atau mulai stabil.",
+      "struktur": "Struktur tren harian jelas turun, dengan harga saat ini berada di bawah EMA20, EMA50, EMA100, dan EMA200, menunjukkan dominasi penjual dalam jangka menengah. Jarak harga yang cukup lebar dari EMA20 menandakan fase ekstensi turun yang mulai masuk area jenuh secara tren. Harga juga masih berada di bawah garis tengah Bollinger Bands, sehingga pantulan yang terjadi sejauh ini baru sebatas rebound di dalam tren turun yang sudah berjalan. Support berlapis di 59111 dan 57959 berperan sebagai penyangga pertama, sementara resistance 62395–64706 adalah rintangan awal bagi upaya pemulihan.",
+      "momentum_volume": "RSI di sekitar 30 mengindikasikan momentum jual kuat namun mulai mendekati area jenuh jual, sementara MACD masih negatif tetapi histogram yang positif dan 'macd arah' menguat menunjukkan tekanan turun mulai melemah. Stoch RSI yang sangat tinggi (di atas 90) menandakan pantulan jangka pendek sudah cukup agresif dan berpotensi mudah mengalami pullback dalam kerangka tren turun. Volatilitas relatif tinggi (ATR sekitar 4,5% dari harga), sehingga pergerakan harian bisa tetap lebar meski tren utamanya turun. OBV yang cenderung naik sebelum candle hari ini mengisyaratkan adanya elemen akumulasi atau setidaknya distribusi yang tidak terlalu agresif, namun volume candle hari ini masih parsial sehingga belum bisa dipakai untuk konfirmasi tambahan.",
+      "konfluensi": [
+        "Harga berada di bawah semua EMA utama dengan struktur tren harian 'turun', mengonfirmasi dominasi tren turun jangka menengah-panjang.",
+        "RSI yang mendekati area jenuh jual sementara MACD histogram menguat menunjukkan tekanan jual mulai melemah, selaras dengan pantulan harga 24 jam terakhir.",
+        "Posisi harga di bawah tengah Bollinger Bands sekaligus di dekat beberapa support horizontal menguatkan narasi pantulan sementara di dalam tren turun.",
+        "Sinyal 'penumpukan posisi beli (long)' pada open interest selaras dengan kenaikan harga tipis, mengindikasikan pantulan saat ini ditopang oleh masuknya posisi long baru di derivatif."
+      ],
+      "kontradiksi": [
+        "Stoch RSI yang sangat overbought berlawanan dengan RSI yang masih dekat area jenuh jual, menandakan pantulan jangka pendek mungkin sudah berlebihan sementara tren besarnya masih lemah.",
+        "OBV yang bergerak naik tidak sepenuhnya sejalan dengan tren harga yang menurun, mengisyaratkan adanya akumulasi atau tekanan jual yang tidak sekuat penurunan harga yang tampak.",
+        "Kenaikan harga yang didorong posisi long derivatif bertabrakan dengan konteks berita ETF yang bernada negatif dan outflow besar, sehingga kekuatan pantulan harga dari sisi spot/ETF masih diragukan."
+      ],
+      "kualitas_tren": "melemah",
+      "pembatalan": "Pembacaan bahwa tren utama masih turun namun mulai melemah akan dianggap batal jika harga mampu menutup candle harian dengan kuat di atas area resistance kunci sekitar 63767,7 dan bertahan di atas EMA20; sebaliknya, penutupan harian yang jelas di bawah support 57959,7 dengan tekanan jual lanjutan akan mengonfirmasi bahwa tren turun kembali menguat, bukan sekadar memasuki fase pelemahan."
+    },
+    "whale": {
+      "ringkasan": "Posisi whale dan ritel sama-sama net long, dengan ritel lebih agresif di sisi long dibanding whale. Divergensi yang negatif namun relatif kecil menunjukkan belum ada pola distribusi atau akumulasi ekstrem yang mencolok. Open interest menunjukkan 'long buildup' yang masih moderat, sementara aliran taker tampak relatif seimbang meski sedikit condong ke jual. Secara keseluruhan, pergerakan tampak cukup wajar tanpa jejak kuat rekayasa satu pihak dominan.",
+      "sinyal_palsu": [],
+      "posisi_whale_vs_ritel": "Whale dan ritel saat ini selaras di sisi long, dengan ritel lebih berat di long sehingga lebih terkesan sebagai kerumunan optimistis daripada skenario distribusi atau akumulasi tersembunyi oleh pemain besar.",
+      "tingkat_kewaspadaan": "sedang",
+      "catatan": "Tidak ada pola candle/volume khusus yang terdeteksi, sehingga penilaian terutama berbasis komposisi posisi dan OI.\nKerumunan ritel yang cukup berat di sisi long bisa membuat pasar rentan jika terjadi sentimen negatif mendadak, namun data ini sendiri belum menunjukkan manuver agresif whale.\nTetap waspadai perubahan mendadak pada divergensi posisi dan volume besar yang tidak disertai perpindahan har"
+    },
+    "outlook": {
+      "ringkasan": "Bitcoin memantul tipis di sekitar $60.000 dengan dukungan long derivatif, tetapi secara teknikal masih berada dalam struktur tren turun di bawah seluruh EMA utama. Di sisi makro, imbal hasil US Treasury yang tinggi, dolar yang relatif kuat, dan rekor outflow ETF spot Bitcoin menjaga tekanan di sisi risk premium, sehingga pergerakan ke depan sangat sensitif terhadap data inflasi dan tenaga kerja yang akan dirilis. Dalam beberapa hari ke depan, keseimbangan antara tekanan jual institusional via ETF, sentimen 'ketakutan ekstrem', dan dinamika data makro akan menjadi penentu utama apakah pasar bergerak menuju konsolidasi stabil atau melanjutkan fase penyesuaian.",
+      "narasi_geopolitik": "Lingkungan makro saat ini menunjukkan kombinasi yang tidak sepenuhnya bersahabat bagi aset berisiko: DXY berada di kisaran 104 dengan kenaikan tipis, sementara imbal hasil US Treasury 10 tahun mendekati 5% dan naik cukup tajam, sehingga imbal hasil riil dolar tetap menarik dibanding aset tanpa imbal hasil seperti Bitcoin. Di sisi lain, indeks saham AS (Nasdaq dan S&P 500) justru menguat kuat dengan VIX turun tajam meski masih berada di area yang relatif tinggi, menandakan selera risiko di ekuitas membaik namun belum benar-benar tenang. Dalam konteks ini, Bitcoin berhadapan dengan kompetisi dari aset dolar berimbal hasil tinggi dan sekaligus bisa ikut menikmati arus risk-on jika reli ekuitas berlanjut, khususnya bila data mendatang meredakan kekhawatiran inflasi dan suku bunga sehingga menahan penguatan lebih lanjut dolar dan yield.\n\nAgenda data ekonomi ke depan padat dengan inflasi Jerman dan zona Euro, serangkaian PMI dan JOLTS AS, sampai puncaknya rilis NFP, CPI AS, dan keputusan FOMC beberapa minggu lagi. Jika data inflasi dan tenaga kerja mengisyaratkan tekanan harga yang mereda atau perlambatan ekonomi, ekspektasi pasar terhadap kenaikan atau penundaan pemangkasan suku bunga Fed bisa melunak, yang pada gilirannya biasanya mengurangi tekanan pada DXY dan yield serta membuka ruang bagi aset berisiko, termasuk ETF Bitcoin, untuk melihat stabilisasi arus. Sebaliknya, data yang menguatkan narasi inflasi persisten dan pasar tenaga kerja yang terlalu panas cenderung menjaga imb",
+      "skenario_naik": {
+        "pemicu": [
+          "Support teknikal 59111–57959 bertahan dan penurunan ke area ini diserap oleh pembeli spot dan derivatif",
+          "Outflow ETF spot Bitcoin AS melambat atau berbalik menjadi netral/masuk sehingga tekanan jual institusional mereda",
+          "Rilis data inflasi Jerman dan zona Euro yang menenangkan pasar sehingga tidak memperkuat ekspektasi pengetatan ECB dan menahan penguatan dolar",
+          "Data ISM, JOLTS, dan terutama NFP/indikator tenaga kerja AS yang tidak terlalu hawkish sehingga mengurangi tekanan naik pada yield dan DXY",
+          "Reli lanjutan di Nasdaq dan S&P 500 dengan VIX bertahan turun, menandakan mode risk-on global tetap terjaga dan isu tarif/regulasi kripto tidak mengalami eskalasi negatif baru"
+        ],
+        "kondisi": "Selama harga bertahan di atas zona support 59111–57959 dan tidak menutup candle harian secara bersih di bawah sekitar 57738 (level batas pembatalan skenario naik), ruang untuk konsolidasi konstruktif dan potensi relief rally di dalam tren turun tetap terbuka, terutama jika resistance awal 62395 mulai teruji dengan"
+      },
+      "skenario_turun": {
+        "pemicu": [
+          "Penembusan tegas di bawah support 57959 dan berlanjut menuju area 55134 sehingga memicu gelombang likuidasi long tambahan dan melemahkan kepercayaan terhadap zona support saat ini",
+          "Outflow ETF spot Bitcoin AS berlanjut dalam ukuran besar atau meningkat di atas rekor November, menandakan de-risking institusional yang belum selesai",
+          "Data inflasi zona Euro dan terutama data tenaga kerja/inflasi AS (ISM, JOLTS, NFP, CPI) yang memperkuat narasi suku bunga tinggi lebih lama sehingga mendorong DXY dan imbal hasil US Treasury di atas level sekarang",
+          "Pembalikan sentimen di pasar saham dengan koreksi tajam pada Nasdaq dan S&P 500 serta kenaikan ulang VIX dari area 20-an ke level yang lebih tinggi, menggeser pasar ke mode risk-off",
+          "Meningkatnya kekhawatiran terhadap usulan tarif baru AS dan sinyal penyelidikan regulasi kripto di masa depan, ditambah realisasi potensi penjualan terkait MicroStrategy atau pergerakan tambahan koin hasil peretasan yang menambah suplai di pasar"
+        ],
+        "kondisi": "Selama harga tetap berada di bawah EMA20 harian (sekitar 63637) dan gagal menembus serta bertahan di atas zona resistance 62395–64706, struktur tren harian yang turun cenderung terjaga, sehingga setiap katalis negatif makro, tarif, atau regulasi lebih mudah menerjemah menjadi tekanan jual lanjutan d"
+      },
+      "faktor_geopolitik": [
+        "Usulan tarif baru Trump yang berpotensi memicu ketegangan dagang dan sentimen risk-off global.",
+        "Peringatan Hoskinson mengenai kemungkinan penyelidikan regulasi kripto pada 2027.",
+        "Serangkaian rilis data tenaga kerja dan inflasi AS (NFP, CPI, PCE) yang akan membentuk ekspektasi jalur suku bunga Fed.",
+        "Data inflasi zona Euro dan pidato Lagarde yang dapat menggerakkan EUR/USD dan arus likuiditas dolar.",
+        "Rekor net outflow ETF spot Bitcoin AS sekitar $5,5–$5,78 miliar yang mencerminkan reposisi institusional terhadap BTC."
+      ],
+      "horizon": "1-2 minggu ke depan"
+    },
+    "model_used": "deepseek/deepseek-v3.2, x-ai/grok-4.3, openai/gpt-5.1, anthropic/claude-sonnet-5",
+    "generated_at": "2026-11-30T04:21:40Z",
+    "critic": {
+      "passed": true,
+      "corrections": [],
+      "tanda": [],
+      "dijalankan": true
+    }
+  },
+  "agen_kebijakan": {
+    "jendela": {
+      "fase": "jeda_akhir_pekan",
+      "waktu_ny": "2026-11-29 23:18 EST",
+      "bursa_as_buka": false,
+      "jam_sampai_buka": 10.2,
+      "panjang_jeda_jam": 65.5,
+      "jeda_mulai": "Jumat 16.00 EST",
+      "jeda_berjalan_jam": 55.3,
+      "dalam_jendela_rawan": true,
+      "buka_berikutnya_utc": "2026-11-30T14:30:00+00:00",
+      "tutup_berikutnya_utc": null,
+      "buka_berikutnya_wib": "Senin · 30 Nov · 21:30 WIB"
+    },
+    "kerapuhan": {
+      "skor": 2,
+      "maks": 5,
+      "tingkat": "sedang",
+      "faktor": [
+        {
+          "nama": "posisi menumpuk satu sisi",
+          "keterangan": "funding bertahan 56 jam di sisi long — bahan bakar likuidasi beruntun kalau arah berbalik"
+        },
+        {
+          "nama": "arus ETF keluar",
+          "keterangan": "arus ETF terakhir negatif ($389.0 juta keluar) — permintaan institusi sedang tidak menopang"
+        }
+      ]
+    },
+    "risiko_jendela": {
+      "tingkat": "sedang",
+      "fase": "jeda_akhir_pekan",
+      "dalam_jendela_rawan": true,
+      "kerapuhan": "sedang"
+    },
+    "pendaratan": {
+      "kuat": 8,
+      "kuat_di_jendela_rawan": 8,
+      "ada_yang_tertahan": true
+    }
+  },
+  "tautan_luar": [
+    {
+      "label": "Lihat Arena Pertempuran BTC",
+      "url": "https://tigorworks.github.io/crypto-battlefield/",
+      "ikon": "swords",
+      "deskripsi": ""
+    }
+  ],
+  "bot_telegram": "tmmcrypto_bot",
+  "disclaimer": "Konten ini bersifat informasional dan bukan saran investasi."
+}
