@@ -1,127 +1,288 @@
 {
-  "dibuat": "2026-12-23T03:27:14Z",
+  "dibuat": "2026-12-24T03:25:44Z",
   "jumlah_run": 60,
   "jumlah_run_biaya": 60,
-  "total_run_tersimpan": 135,
-  "sejak": "2026-10-19T01:28:22Z",
+  "total_run_tersimpan": 136,
+  "sejak": "2026-10-20T01:57:47Z",
   "biaya": {
-    "rata_usd": 0.2241,
+    "rata_usd": 0.2234,
     "maks_usd": 0.30185,
-    "terakhir_usd": 0.20955,
+    "terakhir_usd": 0.19454,
     "run_di_atas_85_persen_budget": 0,
-    "sejak": "2026-10-19T01:28:22Z"
+    "sejak": "2026-10-20T01:57:47Z"
   },
   "biaya_per_langkah": [
     {
       "langkah": "synthesis",
-      "rata_usd": 0.0739,
+      "rata_usd": 0.0736,
       "run": 58,
-      "total_usd": 4.28441,
-      "rata_token_masuk": 12571.6379,
-      "rata_token_keluar": 5815.4655
+      "total_usd": 4.26644,
+      "rata_token_masuk": 12532.4483,
+      "rata_token_keluar": 5789.3793
     },
     {
       "langkah": "outlook",
-      "rata_usd": 0.0579,
+      "rata_usd": 0.0578,
       "run": 60,
-      "total_usd": 3.47662,
-      "rata_token_masuk": 9946.25,
-      "rata_token_keluar": 4551.0833
+      "total_usd": 3.46763,
+      "rata_token_masuk": 9908.3667,
+      "rata_token_keluar": 4540.8333
     },
     {
       "langkah": "critic",
-      "rata_usd": 0.0549,
+      "rata_usd": 0.0547,
       "run": 56,
-      "total_usd": 3.07247,
-      "rata_token_masuk": 22903.3393,
-      "rata_token_keluar": 905.8929
+      "total_usd": 3.06577,
+      "rata_token_masuk": 22835.9286,
+      "rata_token_keluar": 907.4107
     },
     {
       "langkah": "technical",
-      "rata_usd": 0.0161,
+      "rata_usd": 0.016,
       "run": 60,
-      "total_usd": 0.96432,
-      "rata_token_masuk": 2162.3667,
-      "rata_token_keluar": 1336.9
+      "total_usd": 0.96227,
+      "rata_token_masuk": 2161.2167,
+      "rata_token_keluar": 1333.6333
     },
     {
       "langkah": "whale",
       "rata_usd": 0.0086,
       "run": 60,
-      "total_usd": 0.51715,
+      "total_usd": 0.51666,
       "rata_token_masuk": 901.3833,
-      "rata_token_keluar": 749.25
+      "rata_token_keluar": 748.4333
     },
     {
       "langkah": "classify",
-      "rata_usd": 0.0056,
+      "rata_usd": 0.0055,
       "run": 60,
-      "total_usd": 0.33413,
-      "rata_token_masuk": 6619.7333,
-      "rata_token_keluar": 9384.8333
+      "total_usd": 0.33012,
+      "rata_token_masuk": 6614.2667,
+      "rata_token_keluar": 9384.2667
     },
     {
       "langkah": "statements",
       "rata_usd": 0.0048,
       "run": 59,
-      "total_usd": 0.28243,
-      "rata_token_masuk": 6110.4407,
-      "rata_token_keluar": 6897.6271
+      "total_usd": 0.28145,
+      "rata_token_masuk": 6160.4068,
+      "rata_token_keluar": 6926.8644
     },
     {
       "langkah": "filter",
       "rata_usd": 0.0047,
       "run": 60,
-      "total_usd": 0.28119,
-      "rata_token_masuk": 10500.4667,
-      "rata_token_keluar": 4472.3667
+      "total_usd": 0.28078,
+      "rata_token_masuk": 10528.6833,
+      "rata_token_keluar": 4399.2333
     },
     {
       "langkah": "x_posts",
       "rata_usd": 0.0016,
       "run": 58,
-      "total_usd": 0.09525,
+      "total_usd": 0.09507,
       "rata_token_masuk": 575.0,
-      "rata_token_keluar": 423.2241
+      "rata_token_keluar": 421.9828
     },
     {
       "langkah": "format",
       "rata_usd": 0.0012,
       "run": 60,
-      "total_usd": 0.07151,
-      "rata_token_masuk": 1634.6167,
-      "rata_token_keluar": 1823.55
-    },
-    {
-      "langkah": "agenda_dampak",
-      "rata_usd": 0.001,
-      "run": 60,
-      "total_usd": 0.06283,
-      "rata_token_masuk": 1366.3833,
-      "rata_token_keluar": 1221.9
+      "total_usd": 0.07155,
+      "rata_token_masuk": 1633.9667,
+      "rata_token_keluar": 1825.9167
     },
     {
       "langkah": "mechanism",
       "rata_usd": 0.001,
       "run": 60,
-      "total_usd": 0.05985,
-      "rata_token_masuk": 1492.0667,
-      "rata_token_keluar": 1243.2
+      "total_usd": 0.06068,
+      "rata_token_masuk": 1491.5333,
+      "rata_token_keluar": 1243.75
+    },
+    {
+      "langkah": "agenda_dampak",
+      "rata_usd": 0.001,
+      "run": 60,
+      "total_usd": 0.06041,
+      "rata_token_masuk": 1357.1833,
+      "rata_token_keluar": 1206.7333
     },
     {
       "langkah": "riset",
       "rata_usd": 0.0002,
       "run": 60,
-      "total_usd": 0.01422,
-      "rata_token_masuk": 573.2833,
-      "rata_token_keluar": 204.5333
+      "total_usd": 0.01411,
+      "rata_token_masuk": 575.1,
+      "rata_token_keluar": 204.55
     }
   ],
   "durasi": {
-    "rata_detik": 463.7617,
+    "rata_detik": 461.2117,
     "maks_detik": 789.9
   },
   "run": [
+    {
+      "waktu_utc": "2026-12-24T03:25:15Z",
+      "run_type": "pagi",
+      "harga": 47115.0,
+      "biaya_usd": 0.19454,
+      "budget_maks_usd": 0.4,
+      "budget_terpakai_pct": 48.6,
+      "token_masuk": 68825,
+      "token_keluar": 25355,
+      "panggilan_llm": 22,
+      "durasi_detik": 496.4,
+      "critic": {
+        "dijalankan": true,
+        "lolos": true
+      },
+      "langkah": [
+        {
+          "langkah": "synthesis",
+          "biaya_usd": 0.061596,
+          "masuk": 11029,
+          "keluar": 4781,
+          "prompt_char": 36340,
+          "panggilan": 1,
+          "model": [
+            "openai/gpt-5.1"
+          ]
+        },
+        {
+          "langkah": "critic",
+          "biaya_usd": 0.050722,
+          "masuk": 20691,
+          "keluar": 934,
+          "prompt_char": 41742,
+          "panggilan": 1,
+          "model": [
+            "anthropic/claude-sonnet-5"
+          ]
+        },
+        {
+          "langkah": "outlook",
+          "biaya_usd": 0.047611,
+          "masuk": 8433,
+          "keluar": 3707,
+          "prompt_char": 26938,
+          "panggilan": 1,
+          "model": [
+            "openai/gpt-5.1"
+          ]
+        },
+        {
+          "langkah": "technical",
+          "biaya_usd": 0.012836,
+          "masuk": 1933,
+          "keluar": 1042,
+          "prompt_char": 5780,
+          "panggilan": 1,
+          "model": [
+            "openai/gpt-5.1"
+          ]
+        },
+        {
+          "langkah": "whale",
+          "biaya_usd": 0.006571,
+          "masuk": 873,
+          "keluar": 548,
+          "prompt_char": 2856,
+          "panggilan": 1,
+          "model": [
+            "openai/gpt-5.1"
+          ]
+        },
+        {
+          "langkah": "classify",
+          "biaya_usd": 0.003793,
+          "masuk": 6426,
+          "keluar": 4574,
+          "prompt_char": 21362,
+          "panggilan": 5,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "statements",
+          "biaya_usd": 0.003745,
+          "masuk": 7367,
+          "keluar": 4815,
+          "prompt_char": 23834,
+          "panggilan": 5,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "filter",
+          "biaya_usd": 0.003471,
+          "masuk": 8368,
+          "keluar": 3410,
+          "prompt_char": 31221,
+          "panggilan": 2,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "mechanism",
+          "biaya_usd": 0.001813,
+          "masuk": 1495,
+          "keluar": 778,
+          "prompt_char": 5648,
+          "panggilan": 1,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "x_posts",
+          "biaya_usd": 0.001547,
+          "masuk": 575,
+          "keluar": 385,
+          "prompt_char": 1252,
+          "panggilan": 1,
+          "model": [
+            "x-ai/grok-4.3"
+          ]
+        },
+        {
+          "langkah": "format",
+          "biaya_usd": 0.000831,
+          "masuk": 1634,
+          "keluar": 1068,
+          "prompt_char": 4978,
+          "panggilan": 1,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "riset",
+          "biaya_usd": 0.000438,
+          "masuk": 617,
+          "keluar": 44,
+          "prompt_char": 2084,
+          "panggilan": 1,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        },
+        {
+          "langkah": "agenda_dampak",
+          "biaya_usd": 0.000393,
+          "masuk": 1018,
+          "keluar": 337,
+          "prompt_char": 3151,
+          "panggilan": 1,
+          "model": [
+            "deepseek/deepseek-v3.2"
+          ]
+        }
+      ]
+    },
     {
       "waktu_utc": "2026-12-23T03:26:44Z",
       "run_type": "pagi",
@@ -9525,167 +9686,6 @@
           ]
         }
       ]
-    },
-    {
-      "waktu_utc": "2026-10-19T01:28:22Z",
-      "run_type": "pagi",
-      "harga": 82488.5,
-      "biaya_usd": 0.23803,
-      "budget_maks_usd": 0.4,
-      "budget_terpakai_pct": 59.5,
-      "token_masuk": 73377,
-      "token_keluar": 31288,
-      "panggilan_llm": 20,
-      "durasi_detik": 649.4,
-      "critic": {
-        "dijalankan": true,
-        "lolos": true
-      },
-      "langkah": [
-        {
-          "langkah": "synthesis",
-          "biaya_usd": 0.079567,
-          "masuk": 13302,
-          "keluar": 6294,
-          "prompt_char": 43590,
-          "panggilan": 1,
-          "model": [
-            "openai/gpt-5.1"
-          ]
-        },
-        {
-          "langkah": "critic",
-          "biaya_usd": 0.057422,
-          "masuk": 24466,
-          "keluar": 849,
-          "prompt_char": 48988,
-          "panggilan": 1,
-          "model": [
-            "anthropic/claude-sonnet-5"
-          ]
-        },
-        {
-          "langkah": "outlook",
-          "biaya_usd": 0.056603,
-          "masuk": 10706,
-          "keluar": 4322,
-          "prompt_char": 34188,
-          "panggilan": 1,
-          "model": [
-            "openai/gpt-5.1"
-          ]
-        },
-        {
-          "langkah": "technical",
-          "biaya_usd": 0.014882,
-          "masuk": 2002,
-          "keluar": 1238,
-          "prompt_char": 6068,
-          "panggilan": 1,
-          "model": [
-            "openai/gpt-5.1"
-          ]
-        },
-        {
-          "langkah": "classify",
-          "biaya_usd": 0.0078,
-          "masuk": 6754,
-          "keluar": 4608,
-          "prompt_char": 22828,
-          "panggilan": 5,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "whale",
-          "biaya_usd": 0.007061,
-          "masuk": 873,
-          "keluar": 597,
-          "prompt_char": 2847,
-          "panggilan": 1,
-          "model": [
-            "openai/gpt-5.1"
-          ]
-        },
-        {
-          "langkah": "statements",
-          "biaya_usd": 0.004722,
-          "masuk": 4419,
-          "keluar": 3090,
-          "prompt_char": 14196,
-          "panggilan": 3,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "filter",
-          "biaya_usd": 0.003885,
-          "masuk": 6675,
-          "keluar": 7798,
-          "prompt_char": 24322,
-          "panggilan": 2,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "agenda_dampak",
-          "biaya_usd": 0.002817,
-          "masuk": 1570,
-          "keluar": 1247,
-          "prompt_char": 4563,
-          "panggilan": 1,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "x_posts",
-          "biaya_usd": 0.001727,
-          "masuk": 575,
-          "keluar": 457,
-          "prompt_char": 1252,
-          "panggilan": 1,
-          "model": [
-            "x-ai/grok-4.3"
-          ]
-        },
-        {
-          "langkah": "mechanism",
-          "biaya_usd": 0.000991,
-          "masuk": 1527,
-          "keluar": 745,
-          "prompt_char": 5553,
-          "panggilan": 1,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "format",
-          "biaya_usd": 0.000787,
-          "masuk": 1673,
-          "keluar": 926,
-          "prompt_char": 4998,
-          "panggilan": 1,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        },
-        {
-          "langkah": "riset",
-          "biaya_usd": 0.000551,
-          "masuk": 508,
-          "keluar": 43,
-          "prompt_char": 1729,
-          "panggilan": 1,
-          "model": [
-            "deepseek/deepseek-v3.2"
-          ]
-        }
-      ]
     }
   ],
   "critic": {
@@ -9697,7 +9697,7 @@
   "sumber_paling_sering_gagal": [
     {
       "sumber": "feed:coinjournal.net",
-      "run": 23
+      "run": 24
     },
     {
       "sumber": "feed:news.google.com",
@@ -9713,7 +9713,7 @@
     },
     {
       "sumber": "etf_flow",
-      "run": 3
+      "run": 2
     },
     {
       "sumber": "feed:ambcrypto.com",
@@ -9729,15 +9729,6 @@
     }
   ],
   "riwayat_siaga": [
-    {
-      "waktu_utc": "2026-11-24T07:06:42Z",
-      "tingkat": "rendah",
-      "kerapuhan": "rendah",
-      "fase": "tutup_harian",
-      "harga": 60526.8,
-      "harga_sesudah": 59217.5,
-      "perubahan_pct": -2.16
-    },
     {
       "waktu_utc": "2026-11-25T05:35:46Z",
       "tingkat": "rendah",
@@ -9996,6 +9987,15 @@
       "kerapuhan": "sedang",
       "fase": "tutup_harian",
       "harga": 47180.6,
+      "harga_sesudah": 47115.0,
+      "perubahan_pct": -0.14
+    },
+    {
+      "waktu_utc": "2026-12-24T03:25:15Z",
+      "tingkat": "rendah",
+      "kerapuhan": "sedang",
+      "fase": "tutup_harian",
+      "harga": 47115.0,
       "harga_sesudah": null,
       "perubahan_pct": null
     }
@@ -10003,14 +10003,14 @@
   "siaga_vs_harga": [
     {
       "tingkat": "rendah",
-      "jumlah": 33,
-      "rata_perubahan_pct": -1.8348,
+      "jumlah": 34,
+      "rata_perubahan_pct": -1.785,
       "turun_lebih_2_persen": 13
     },
     {
       "tingkat": "sedang",
-      "jumlah": 23,
-      "rata_perubahan_pct": 0.0139,
+      "jumlah": 22,
+      "rata_perubahan_pct": 0.0545,
       "turun_lebih_2_persen": 4
     },
     {
