@@ -1,0 +1,1674 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T03:35:34Z",
+  "generated_at_wib": "2 Januari 2027, 10:35 WIB",
+  "run_type": "pagi",
+  "data_quality": {
+    "sources_ok": 13,
+    "sources_total": 13,
+    "skor_berbobot": 100.0,
+    "failed_sources": [],
+    "confidence": "baik",
+    "llm_cost_usd": 0.27621,
+    "llm_token_masuk": 72847,
+    "llm_token_keluar": 27958,
+    "llm_token_total": 100805,
+    "durasi_detik": 302.3,
+    "berita_corong": {
+      "terkumpul": 1238,
+      "segar": 201,
+      "unik": 194,
+      "kandidat_llm": 72,
+      "dipakai": 25
+    },
+    "catatan": [
+      "Riset berita tambahan: bitcoin ETF net outflow; Fed QT tapering; quantum computing crypto risk; SEC crypto custody rule; US Treasury crypto sanctions; China digital yuan update",
+      "Feed gagal: coinjournal.net"
+    ]
+  },
+  "price": {
+    "last": 47291.4,
+    "change_24h_pct": -4.11,
+    "high_24h": 49657.1,
+    "low_24h": 46397.8,
+    "volume_24h": 315667531.0170631
+  },
+  "price_series": [
+    {
+      "t": 1793750400000,
+      "c": 80508.0
+    },
+    {
+      "t": 1793836800000,
+      "c": 76087.4
+    },
+    {
+      "t": 1793923200000,
+      "c": 75848.1
+    },
+    {
+      "t": 1794009600000,
+      "c": 75868.0
+    },
+    {
+      "t": 1794096000000,
+      "c": 74846.4
+    },
+    {
+      "t": 1794182400000,
+      "c": 75361.9
+    },
+    {
+      "t": 1794268800000,
+      "c": 73795.8
+    },
+    {
+      "t": 1794355200000,
+      "c": 74018.6
+    },
+    {
+      "t": 1794441600000,
+      "c": 71461.0
+    },
+    {
+      "t": 1794528000000,
+      "c": 68311.1
+    },
+    {
+      "t": 1794614400000,
+      "c": 64155.0
+    },
+    {
+      "t": 1794700800000,
+      "c": 65348.3
+    },
+    {
+      "t": 1794787200000,
+      "c": 64879.4
+    },
+    {
+      "t": 1794873600000,
+      "c": 64947.8
+    },
+    {
+      "t": 1794960000000,
+      "c": 63070.6
+    },
+    {
+      "t": 1795046400000,
+      "c": 61984.8
+    },
+    {
+      "t": 1795132800000,
+      "c": 58952.7
+    },
+    {
+      "t": 1795219200000,
+      "c": 60213.4
+    },
+    {
+      "t": 1795305600000,
+      "c": 61268.8
+    },
+    {
+      "t": 1795392000000,
+      "c": 61272.8
+    },
+    {
+      "t": 1795478400000,
+      "c": 59827.3
+    },
+    {
+      "t": 1795564800000,
+      "c": 60458.1
+    },
+    {
+      "t": 1795651200000,
+      "c": 60574.4
+    },
+    {
+      "t": 1795737600000,
+      "c": 59922.9
+    },
+    {
+      "t": 1795824000000,
+      "c": 59374.2
+    },
+    {
+      "t": 1795910400000,
+      "c": 60009.0
+    },
+    {
+      "t": 1795996800000,
+      "c": 59616.0
+    },
+    {
+      "t": 1796083200000,
+      "c": 59690.4
+    },
+    {
+      "t": 1796169600000,
+      "c": 58934.2
+    },
+    {
+      "t": 1796256000000,
+      "c": 52847.0
+    },
+    {
+      "t": 1796342400000,
+      "c": 45492.2
+    },
+    {
+      "t": 1796428800000,
+      "c": 43078.9
+    },
+    {
+      "t": 1796515200000,
+      "c": 46428.5
+    },
+    {
+      "t": 1796601600000,
+      "c": 47425.9
+    },
+    {
+      "t": 1796688000000,
+      "c": 47329.6
+    },
+    {
+      "t": 1796774400000,
+      "c": 50435.5
+    },
+    {
+      "t": 1796860800000,
+      "c": 46920.3
+    },
+    {
+      "t": 1796947200000,
+      "c": 46966.4
+    },
+    {
+      "t": 1797033600000,
+      "c": 47626.1
+    },
+    {
+      "t": 1797120000000,
+      "c": 47599.7
+    },
+    {
+      "t": 1797206400000,
+      "c": 45742.2
+    },
+    {
+      "t": 1797292800000,
+      "c": 44304.0
+    },
+    {
+      "t": 1797379200000,
+      "c": 44040.3
+    },
+    {
+      "t": 1797465600000,
+      "c": 44844.4
+    },
+    {
+      "t": 1797552000000,
+      "c": 45740.8
+    },
+    {
+      "t": 1797638400000,
+      "c": 47075.1
+    },
+    {
+      "t": 1797724800000,
+      "c": 46447.5
+    },
+    {
+      "t": 1797811200000,
+      "c": 45047.6
+    },
+    {
+      "t": 1797897600000,
+      "c": 48034.8
+    },
+    {
+      "t": 1797984000000,
+      "c": 47060.7
+    },
+    {
+      "t": 1798070400000,
+      "c": 49208.8
+    },
+    {
+      "t": 1798156800000,
+      "c": 49907.4
+    },
+    {
+      "t": 1798243200000,
+      "c": 49347.2
+    },
+    {
+      "t": 1798329600000,
+      "c": 49282.7
+    },
+    {
+      "t": 1798416000000,
+      "c": 49017.7
+    },
+    {
+      "t": 1798502400000,
+      "c": 48076.1
+    },
+    {
+      "t": 1798588800000,
+      "c": 49997.9
+    },
+    {
+      "t": 1798675200000,
+      "c": 49387.8
+    },
+    {
+      "t": 1798761600000,
+      "c": 47377.0
+    },
+    {
+      "t": 1798848000000,
+      "c": 47291.4
+    }
+  ],
+  "technical": {
+    "1d": {
+      "harga": 47291.4,
+      "tren": {
+        "ema20": 48621.65,
+        "ema50": 53805.89,
+        "ema100": 60739.55,
+        "ema200": 66203.61,
+        "posisi": {
+          "ema20": "di_bawah",
+          "ema50": "di_bawah",
+          "ema100": "di_bawah",
+          "ema200": "di_bawah"
+        },
+        "cross_50_200": null,
+        "cross_20_50": null,
+        "struktur": "turun"
+      },
+      "momentum": {
+        "rsi": 42.7,
+        "rsi_zona": "netral",
+        "macd": -1091.79,
+        "macd_signal": -1645.55,
+        "macd_histogram": 553.76,
+        "macd_arah": "melemah",
+        "stoch_rsi_k": 66.2,
+        "stoch_rsi_d": 78.8,
+        "divergensi_rsi": null
+      },
+      "volatilitas": {
+        "bb_atas": 51119.82,
+        "bb_tengah": 47361.57,
+        "bb_bawah": 43603.32,
+        "bb_bandwidth": 15.87,
+        "bb_squeeze": false,
+        "posisi_dalam_band": "dalam",
+        "atr": 2444.55,
+        "atr_pct": 5.17
+      },
+      "volume": {
+        "terakhir": 85194220.0,
+        "rata_20": 404842052.0,
+        "rasio_vs_rata": 0.21,
+        "kelengkapan": 0.146,
+        "parsial": true,
+        "obv": -17265201605.0,
+        "obv_arah": "turun",
+        "obv_arah_tanpa_candle_berjalan": true,
+        "vwap_harian": 47031.73,
+        "vwap_harian_parsial": true
+      },
+      "level": {
+        "support": [
+          42511.6,
+          40787.1
+        ],
+        "resistance": [
+          50710.4,
+          55134.0,
+          57959.7
+        ],
+        "high": 87399.0,
+        "low": 40787.1,
+        "fib_236": 76398.59,
+        "fib_382": 69593.25,
+        "fib_500": 64093.05,
+        "fib_618": 58592.85,
+        "fib_786": 50762.05,
+        "pivot": {
+          "pivot": 48014.7,
+          "r1": 49019.4,
+          "r2": 50661.8,
+          "s1": 46372.3,
+          "s2": 45367.6
+        }
+      }
+    },
+    "key_levels": {
+      "support": [
+        42511.6,
+        40787.1
+      ],
+      "resistance": [
+        50710.4,
+        55134.0,
+        57959.7
+      ],
+      "invalidasi_naik": 41289.32,
+      "invalidasi_turun": 51932.68
+    },
+    "oi_price_signal": "long_liquidation",
+    "oi_price_interpretasi": "Harga turun dengan open interest turun: posisi long ditutup atau dilikuidasi.",
+    "oi_change_pct": -0.04,
+    "sinyal_palsu": [
+      {
+        "jenis": "penolakan_bawah",
+        "arah": "bullish",
+        "keterangan": "Wick bawah 894 berbanding badan candle 89 — pembeli menyerap tekanan jual di area itu.",
+        "kekuatan": 3,
+        "penjelasan": [
+          "Kode membandingkan tiga bagian candle terakhir: badannya (jarak harga buka ke harga tutup), bayangan bawahnya, dan rentang penuh candle. Pola ini tercatat kalau bayangan bawah lebih dari dua kali panjang badan sekaligus mengisi lebih dari separuh rentangnya.",
+          "Bayangan panjang di bawah berarti harga sempat jatuh jauh ke area itu lalu diangkat kembali sebelum candle-nya tutup. Ada yang bersedia membeli dalam jumlah cukup besar untuk menyerap seluruh tekanan jualnya. Areanya jadi layak dicatat sebagai tempat permintaan menumpuk.",
+          "Kalau candle berikutnya ditutup di bawah ujung bayangan itu, permintaan tadi berarti sudah habis dan pembacaannya gugur."
+        ],
+        "arti_singkat": "Tekanan jual ke area itu habis diserap pembeli sebelum candle tutup.",
+        "timeframe": "1d"
+      }
+    ],
+    "pergerakan_24j": {
+      "arah": "turun",
+      "perubahan_pct": -4.11,
+      "besaran": "wajar",
+      "atr_harian_pct": 5.17,
+      "jenis": "long_ditutup",
+      "jenis_ringkas": "long ditutup",
+      "jenis_arti": "Harga turun karena posisi long ditutup — sebagian terpaksa dilikuidasi otomatis saat harga jatuh. Tekanan seperti ini biasanya mereda begitu posisi yang paling rapuh selesai ditutup.",
+      "perubahan_oi_pct": -0.04,
+      "volume_rasio_vs_rata": null,
+      "volume_konfirmasi": null,
+      "pendorong": "berita",
+      "berita_pendukung": [
+        "ETF Bitcoin AS Catat Aliran Keluar Bersih Tahunan Pertama, Investor Tarik $7,3 Miliar",
+        "Minyak melonjak, bitcoin tergelincir setelah AS dan Israel luncurkan serangan baru ke Iran",
+        "Bitcoin tenggelam ke $47.000 setelah AS luncurkan serangan baru ke Iran"
+      ],
+      "berita_berlawanan": [],
+      "ringkas": "Harga turun 4,11% dalam 24 jam — pergerakan dalam kisaran wajar. Harga turun karena posisi long ditutup — sebagian terpaksa dilikuidasi otomatis saat harga jatuh. Tekanan seperti ini biasanya mereda begitu posisi yang paling rapuh selesai ditutup. Ada 10 berita berdampak kuat yang searah."
+    }
+  },
+  "market": {
+    "funding_rate": 5.37e-06,
+    "open_interest": 12029.45,
+    "funding_persisten_jam": 8,
+    "funding_rata_7h_pct": 0.0028,
+    "fear_greed": {
+      "value": 12,
+      "label": "Ketakutan Ekstrem",
+      "previous": 19
+    },
+    "hashrate": 979.67,
+    "difficulty": 126670117964737.3,
+    "fee_fastest_sat_vb": 1,
+    "fee_hour_sat_vb": 1,
+    "etf_flow_usd": -32400000.0,
+    "etf_flow_date": "31 Dec 2026",
+    "etf_flow_sumber": "Farside",
+    "etf_flow_verifikasi": {
+      "status": "tanpa_pembanding"
+    },
+    "etf_flow_kedaluwarsa": false,
+    "btc_dominance_pct": 53.81,
+    "likuidasi_long_usd": 4664390.0,
+    "likuidasi_short_usd": 782107.0,
+    "likuidasi_total_usd": 5446497.0,
+    "likuidasi_jumlah_order": 500,
+    "likuidasi_sisi_dominan": "long",
+    "likuidasi_terbesar": {
+      "nilai_usd": 494560.0,
+      "sisi": "long"
+    },
+    "likuidasi_cakupan_jam": 3.3,
+    "likuidasi_sumber": "OKX BTC-USDT-SWAP"
+  },
+  "macro": {
+    "dxy": 107.44,
+    "ust10y": 5.2,
+    "wti": null,
+    "gold": null,
+    "nasdaq": 24493.17,
+    "sp500": 7265.61,
+    "vix": 17.69,
+    "usdjpy": 162.43,
+    "dxy_change_pct": 0.41,
+    "ust10y_change_pct": 2.85,
+    "wti_change_pct": null,
+    "gold_change_pct": null,
+    "nasdaq_change_pct": -0.96,
+    "sp500_change_pct": -0.9,
+    "vix_change_pct": 5.17,
+    "usdjpy_change_pct": -0.19,
+    "fed_balance_sheet": 6750637000000.0,
+    "m2": 23623400000000.0
+  },
+  "whale": {
+    "whale_long_pct": 62.07,
+    "whale_short_pct": 37.93,
+    "whale_ratio": 1.637,
+    "whale_tren_long_pp": 2.64,
+    "ritel_long_pct": 69.11,
+    "ritel_short_pct": 30.89,
+    "ritel_ratio": 2.237,
+    "ritel_tren_long_pp": 6.1,
+    "divergensi": -7.04,
+    "divergensi_label": "selaras",
+    "taker_buy_sell_ratio": 1.134,
+    "taker_tren": "seimbang",
+    "periode": "1h",
+    "jam_dipantau": 24,
+    "sumber_whale": "okx",
+    "sumber_ritel": "okx"
+  },
+  "options": {
+    "dvol": 63.81,
+    "dvol_perubahan_7h_pp": 2.88,
+    "dvol_min_7h": 57.78,
+    "dvol_maks_7h": 65.31,
+    "put_call_ratio_oi": 0.774,
+    "oi_call_btc": 183781.7,
+    "oi_put_btc": 142159.1,
+    "iv_atm_call": 66.66,
+    "iv_atm_put": 66.66,
+    "skew_put_call": 0.0,
+    "max_pain_expiry_terdekat": 49500.0,
+    "expiry_terdekat": "2027-01-02T08:00:00Z",
+    "expiry_oi_terbesar": "2027-03-26T08:00:00Z",
+    "oi_pada_expiry_terbesar_btc": 97158.5,
+    "harga_dasar_deribit": 47381.41,
+    "realized_vol_30hari_pct": 84.35,
+    "iv_rv_ratio": 0.76
+  },
+  "onchain": {
+    "metrik_tersedia": [
+      "CapMVRVCur",
+      "AdrActCnt",
+      "SplyCur",
+      "CapMrktCurUSD"
+    ],
+    "mvrv": 0.96,
+    "alamat_aktif": 522360,
+    "pasokan_beredar": 20133270,
+    "market_cap_usd": 951551054230,
+    "mvrv_perubahan_30hari_pct": -5.04,
+    "alamat_aktif_perubahan_30hari_pct": -39.73,
+    "pasokan_beredar_perubahan_30hari_pct": 0.06,
+    "market_cap_usd_perubahan_30hari_pct": -10.74,
+    "mvrv_zona": "di_bawah_biaya_perolehan"
+  },
+  "flows": {
+    "harga_coinbase": 47231.75,
+    "premium_coinbase_usd": -59.65,
+    "premium_coinbase_pct": -0.1261,
+    "premium_coinbase_label": "tekanan jual dari sisi AS",
+    "stablecoin_cap_usd": 237878510485.0,
+    "stablecoin_perubahan_24j_usd": -96350848.0,
+    "stablecoin_perubahan_24j_pct": -0.04,
+    "stablecoin_rincian": {
+      "tether": 169115801783.0,
+      "usd-coin": 68762708702.0
+    }
+  },
+  "news": [
+    {
+      "id": "dbcb32b7302c",
+      "judul": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "judul_id": "ETF Bitcoin AS Catat Aliran Keluar Bersih Tahunan Pertama, Investor Tarik $7,3 Miliar",
+      "ringkasan_id": "ETF spot Bitcoin AS menarik $155,9 juta di minggu perdagangan terakhir 2026, mengakhiri tahun di mana harga Bitcoin turun lebih dari 43%.",
+      "sumber": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "waktu_utc": "2027-01-01T13:33:03Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "ETF Bitcoin AS catat arus keluar bersih tahunan pertama → permintaan institusional langsung melalui ETF melemah → tekanan jual pada harga Bitcoin.",
+      "entitas": [
+        "US spot Bitcoin ETFs"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 2,
+      "reaksi_harga_1j": -1.18,
+      "catatan_reaksi": "Harga bergerak searah sentimen; kemungkinan sudah tercermin di harga."
+    },
+    {
+      "id": "e4a01ae4f951",
+      "judul": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "judul_id": "Minyak melonjak, bitcoin tergelincir setelah AS dan Israel luncurkan serangan baru ke Iran",
+      "ringkasan_id": "Harga minyak mentah melonjak di platform perdagangan lepas pantai seperti Hyperliquid, meskipun pasar AS tutup untuk liburan Tahun Baru.",
+      "sumber": "MarketWatch.com - Top Stories",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "waktu_utc": "2027-01-02T02:26:00Z",
+      "kategori": "geopolitik",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 5,
+      "horizon": "langsung",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Serangan AS-Israel ke Iran → ketidakpastian geopolitik meningkat → investor mengurangi eksposur ke aset berisiko tinggi termasuk Bitcoin.",
+      "entitas": [
+        "AS",
+        "Israel",
+        "Iran",
+        "Hyperliquid"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.14,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "957de910cc97",
+      "judul": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "judul_id": "Bitcoin tenggelam ke $47.000 setelah AS luncurkan serangan baru ke Iran",
+      "ringkasan_id": "null",
+      "sumber": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "waktu_utc": "2027-01-02T02:25:08Z",
+      "kategori": "geopolitik",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 5,
+      "horizon": "langsung",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Serangan baru AS ke Iran → eskalasi konflik Timur Tengah → sentimen pasar global memburuk → tekanan jual aset spekulatif seperti Bitcoin.",
+      "entitas": [
+        "AS",
+        "Iran"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.14,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "e139803d91e6",
+      "judul": "Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune",
+      "judul_id": "ETF Bitcoin Rugi $7,3 Miliar pada 2026, Tahun Pertama Aliran Keluar Bersih",
+      "ringkasan_id": "ETF Bitcoin Rugi $7,3 Miliar pada 2026, Tahun Pertama Aliran Keluar Bersih.",
+      "sumber": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlJTemlZVm9oWW0wSjdpdlNGYnROdVk5S1Fqck1WRmpHOWNDWFdjOFFWdC1RalFGRGRfQ0Z5VS1uWElhX2xrX0VjazRwbWY5amc5cU96YVZfc0REbi1fQzlIRDdvemh2Z0RNSHRjVk9xRHlhanNrRlloRmNsMFIteV9BcHZPalpOaUtXTDV3UllxVmUxN0JIOWZHb0V4UQ?oc=5",
+      "waktu_utc": "2027-01-02T00:37:39Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "ETF Bitcoin kehilangan $7.3 miliar (arus keluar bersih) → penjualan aset Bitcoin oleh penyedia ETF untuk memenuhi penebusan → peningkatan pasokan jual di pasar.",
+      "entitas": [
+        "Bitcoin ETFs"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.79,
+      "catatan_reaksi": "Harga bergerak berlawanan dengan sentimen berita."
+    },
+    {
+      "id": "3b3a3b7553e8",
+      "judul": "Bitcoin ETFs See First Year in the Red",
+      "judul_id": "ETF Bitcoin Catat Tahun Pertama dalam Zona Merah",
+      "ringkasan_id": "ETF spot Bitcoin berkinerja lebih buruk di 2026 daripada tahun-tahun sebelumnya, karena volatilitas tinggi menyebabkan investor institusi menahan diri.",
+      "sumber": "U.Today - IT, AI and Fintech Daily News for You Today",
+      "url": "https://u.today/bitcoin-etfs-see-first-year-in-the-red",
+      "waktu_utc": "2027-01-01T12:59:58Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Volatilitas tinggi sepanjang 2026 → investor institusional menahan diri dari berinvestasi di ETF Bitcoin → berkurangnya permintaan institusional yang mendukung harga.",
+      "entitas": [
+        "Spot Bitcoin ETFs"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 2,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "9d829eb832e9",
+      "judul": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "judul_id": "Bagaimana Kekhawatiran AI dan Quantum Menjatuhkan Bitcoin pada 2026",
+      "ringkasan_id": "Dalam satu minggu Desember, peringatan pemerintah dan pengungkapan samar dari laboratorium AI mengirim Bitcoin di bawah $50.000.",
+      "sumber": "Decrypt",
+      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "waktu_utc": "2026-12-31T16:01:03Z",
+      "kategori": "teknologi",
+      "relevansi_btc": 70,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "pendek",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Peringatan pemerintah dan pengungkapan samar dari lab AI tentang risiko teknologi → ketakutan investor terhadap ancaman eksistensial pada keamanan kriptografi Bitcoin → penjualan karena ketidakpastian jangka panjang.",
+      "entitas": [
+        "AI labs"
+      ],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.02,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "48066983fa6d",
+      "judul": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "judul_id": "Harga Bitcoin Jatuh ke $47.000 Setelah AS dan Israel Serang Iran",
+      "ringkasan_id": "Harga bitcoin turun di bawah $47.000 pada Hari Tahun Baru setelah AS dan Israel meluncurkan serangan baru ke Iran dan Teheran menembakkan rudal ke arah Israel.",
+      "sumber": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "waktu_utc": "2027-01-02T01:56:51Z",
+      "kategori": "geopolitik",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "AS dan Israel luncurkan serangan baru ke Iran → ketakutan atas perang regional yang lebih luas → pelarian modal dari aset kripto ke aset yang dianggap lebih aman.",
+      "entitas": [
+        "AS",
+        "Israel",
+        "Iran",
+        "Bitcoin Magazine"
+      ],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": 0.07,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "69e8bfcc3ac7",
+      "judul": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+      "judul_id": "Serangan AS-Israel ke Iran Hapus Pemulihan Tahun Baru Bitcoin",
+      "ringkasan_id": "Bitcoin turun lebih dari 4% pada hari pertama 2027 karena AS dan Israel meluncurkan serangan militer baru terhadap Iran, menghapus pemulihan sebelumnya di seluruh pasar kripto.",
+      "sumber": "BeInCrypto",
+      "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/",
+      "waktu_utc": "2027-01-01T23:36:23Z",
+      "kategori": "geopolitik",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Serangan militer AS-Israel ke Iran → eskalasi geopolitik mendadak → sentimen risk-off di pasar keuangan global → penjualan aset berisiko tinggi termasuk Bitcoin.",
+      "entitas": [
+        "AS",
+        "Israel",
+        "Iran",
+        "Donald Trump"
+      ],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -1.16,
+      "catatan_reaksi": "Harga bergerak searah sentimen; kemungkinan sudah tercermin di harga."
+    },
+    {
+      "id": "81caf25dcdd3",
+      "judul": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+      "judul_id": "Opsi Bitcoin menunjukkan sedikit peluang pemulihan setelah laporan pekerjaan dan inflasi AS",
+      "ringkasan_id": "Analisis data SignalPlus memperkirakan pergerakan Bitcoin pada 15–22 Januari sebesar $3.724, hanya $81 di bawah estimasi minggu sebelumnya.",
+      "sumber": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+      "waktu_utc": "2027-01-01T17:30:03Z",
+      "kategori": "makro",
+      "relevansi_btc": 70,
+      "sentimen": "netral",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "SignalPlus"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "e93d785478e9",
+      "judul": "U.S jobless claims hit 188K — Is crypto facing a longer rate hike cycle?",
+      "judul_id": "Klaim pengangguran AS mencapai 188K — Apakah kripto menghadapi siklus kenaikan suku bunga yang lebih panjang?",
+      "ringkasan_id": "Artikel membahas apakah kenaikan suku bunga Januari hanya awal dari siklus yang lebih panjang untuk kripto.",
+      "sumber": "AMBCrypto",
+      "url": "https://ambcrypto.com/u-s-jobless-claims-hit-188k-is-crypto-facing-a-longer-rate-hike-cycle/",
+      "waktu_utc": "2027-01-01T09:00:42Z",
+      "kategori": "makro",
+      "relevansi_btc": 70,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "7971c038368c",
+      "judul": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "judul_id": "CryptoQuant: Harga Bitcoin Bisa Capai $99.000 pada 2027 Bergantung Fed dan Perkembangan Kuantum",
+      "ringkasan_id": "CryptoQuant memberikan estimasi rendah, dasar, dan tinggi untuk puncak harga Bitcoin pada 2027, yaitu $74.000, $84.000, dan $99.000, bergantung pada kebijakan Fed dan perkembangan teknologi kuantum.",
+      "sumber": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+      "waktu_utc": "2026-12-31T19:01:38Z",
+      "kategori": "makro",
+      "relevansi_btc": 60,
+      "sentimen": "bullish",
+      "kekuatan": 3,
+      "horizon": "struktural",
+      "status_kepastian": null,
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "CryptoQuant",
+        "Fed"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "7869a55cec88",
+      "judul": "The CLARITY Act Failed in 2026—What It Means and What Comes Next",
+      "judul_id": "CLARITY Act Gagal di 2026—Apa Artinya dan Langkah Selanjutnya",
+      "ringkasan_id": "CLARITY Act gagal dengan skor 49-50 di Senat AS. Artikel membahas alasan kegagalan, reaksi pasar dan regulator, serta implikasi Kongres yang dikuasai Demokrat pada 2027 untuk kripto.",
+      "sumber": "Bitcoin News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-what-means-whats-next/",
+      "waktu_utc": "2027-01-01T23:00:00Z",
+      "kategori": "regulasi",
+      "relevansi_btc": 50,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Senat AS",
+        "Demokrat"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.41,
+      "catatan_reaksi": "Harga bergerak searah sentimen; kemungkinan sudah tercermin di harga."
+    },
+    {
+      "id": "5ee700c40e99",
+      "judul": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "judul_id": "Bitcoin Mulai 2027 di Bawah $50K Saat Ekonom Peringatkan Risiko yang Sudah Dikenal",
+      "ringkasan_id": "Bitcoin jatuh di bawah $50.000 tepat sebelum akhir 2026, menutup tahun dengan penurunan 43,6% setelah kehilangan 17,2% hanya di bulan Desember.",
+      "sumber": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "waktu_utc": "2027-01-01T12:20:41Z",
+      "kategori": "makro",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 2,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "1ebc0310f539",
+      "judul": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "judul_id": "'Pembantaian Malam Tahun Baru': Pasar Obligasi Anjlok, Seret Bitcoin, Saat Trump Setujui Tarif Tembaga dan Pertimbangkan Serangan ke Iran",
+      "ringkasan_id": "Ringkasan tidak tersedia. Judul mengindikasikan gejolak pasar obligasi dan geopolitik yang mempengaruhi harga Bitcoin.",
+      "sumber": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "waktu_utc": "2026-12-31T16:02:46Z",
+      "kategori": "geopolitik",
+      "relevansi_btc": 80,
+      "sentimen": "bearish",
+      "kekuatan": 5,
+      "horizon": "langsung",
+      "status_kepastian": "belum_dikonfirmasi",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Trump pertimbangkan serangan ke Iran dan setujui tarif tembaga → kekhawatiran inflasi dan ketegangan geopolitik meningkat → investor mencari aset safe-haven, keluar dari aset berisiko seperti Bitcoin.",
+      "entitas": [
+        "Trump"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.02,
+      "catatan_reaksi": "Pasar praktis mengabaikan berita ini."
+    },
+    {
+      "id": "27a24d57323a",
+      "judul": "US Spot Bitcoin ETFs Post First Year of Net Outflows - The Defiant",
+      "judul_id": "ETF Bitcoin Spot AS Catat Tahun Pertama dengan Arus Keluar Bersih - The Defiant",
+      "ringkasan_id": "ETF Bitcoin Spot AS mencatat tahun pertama mereka dengan arus keluar bersih, berdasarkan laporan dari The Defiant.",
+      "sumber": "The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXU4YkFhbDB3WEx2ZXpvOG84TEhCTTZUYldaR1ZfZC13OEYxbndJZEZmbVRQV0w2ZWtVenI3Vm4xY1E1NW9KWnFFYklTeFE0V2UwX0hZY1AtQ3BhZUItRk9pRDViUW15dmhNN3d6NXRZVmhHZFhacFJESmszTXV2THZ3cW4tNFRXTUtnTUhTbmg?oc=5",
+      "waktu_utc": "2027-01-01T21:53:53Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "159426a7c5d1",
+      "judul": "When Will Bitcoin Recover? Two Reports Point to the Same Month",
+      "judul_id": "Kapan Bitcoin Pulih? Dua Laporan Menunjuk ke Bulan yang Sama",
+      "ringkasan_id": "Dua firma riset menunjuk tanda harapan untuk pemulihan Bitcoin berdasarkan data on-chain yang menunjukkan zona bottom pasar bear sebelumnya.",
+      "sumber": "BeInCrypto",
+      "url": "https://beincrypto.com/bitcoin-bottom-zone-recovery-months-2027/",
+      "waktu_utc": "2027-01-01T11:50:24Z",
+      "kategori": "onchain",
+      "relevansi_btc": 75,
+      "sentimen": "bullish",
+      "kekuatan": 2,
+      "horizon": "struktural",
+      "status_kepastian": null,
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "515c477fdeb3",
+      "judul": "Why Bitcoin 5% price hike after FOMC minutes isn’t a true sign of market recovery",
+      "judul_id": "Mengapa Kenaikan Harga Bitcoin 5% Setelah Menit FOMC Bukan Tanda Pemulihan Pasar Sejati",
+      "ringkasan_id": "Kenaikan harga 5% didorong oleh short squeeze besar dengan likuidasi posisi short $595 juta, bukan tanda pemulihan fundamental.",
+      "sumber": "AMBCrypto",
+      "url": "https://ambcrypto.com/why-bitcoin-5-price-hike-after-fomc-minutes-isnt-a-true-sign-of-market-recovery/",
+      "waktu_utc": "2026-12-31T17:00:45Z",
+      "kategori": "makro",
+      "relevansi_btc": 65,
+      "sentimen": "bearish",
+      "kekuatan": 3,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "FOMC"
+      ],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "7e4bbb98be57",
+      "judul": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+      "judul_id": "Strategy Bayar $243 Juta untuk Membuat Menunggu Pemulihan Bitcoin Lebih Murah",
+      "ringkasan_id": "Perusahaan Strategy menghabiskan $242.6 juta untuk membeli kembali saham preferennya, mengurangi beban dividen, tanpa menambah holding Bitcoin.",
+      "sumber": "CryptoSlate",
+      "url": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+      "waktu_utc": "2027-01-01T16:30:28Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 60,
+      "sentimen": "netral",
+      "kekuatan": 2,
+      "horizon": "pendek",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Strategy"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "09622ccad3ac",
+      "judul": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "judul_id": "Crystal Ball Crypto 2027: Bisakah Crypto Bangkit Kembali?",
+      "ringkasan_id": "Pemulihan Bitcoin pada 2027 dimungkinkan namun bergantung pada Fed, kekhawatiran kuantum, dan definisi kebangkitan.",
+      "sumber": "Decrypt",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "waktu_utc": "2027-01-01T14:01:03Z",
+      "kategori": "makro",
+      "relevansi_btc": 50,
+      "sentimen": "netral",
+      "kekuatan": 3,
+      "horizon": "struktural",
+      "status_kepastian": null,
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Fed"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "26880f4279f4",
+      "judul": "Bitcoin’s Biggest Critic Dismisses Viral Bitcoin Recovery Expectations",
+      "judul_id": "Kritikus Terbesar Bitcoin Tolak Ekspektasi Pemulihan Bitcoin yang Viral",
+      "ringkasan_id": "Peter Schiff memperingatkan investor terhadap klaim viral tentang pemulihan Bitcoin, meski investor tetap percaya potensi jangka panjangnya.",
+      "sumber": "U.Today - IT, AI and Fintech Daily News for You Today",
+      "url": "https://u.today/bitcoins-biggest-critic-dismisses-viral-bitcoin-recovery-expectations",
+      "waktu_utc": "2026-12-31T16:31:01Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 55,
+      "sentimen": "bearish",
+      "kekuatan": 2,
+      "horizon": "struktural",
+      "status_kepastian": null,
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Peter Schiff"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "opini",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "c8de539761bb",
+      "judul": "Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026",
+      "judul_id": "Robert Kiyosaki Sarankan Beli Saat Turun, Lalu Jual Semua Cryptonya di 2026",
+      "ringkasan_id": "Robert Kiyosaki memperingatkan koreksi bersejarah, dilaporkan membeli bitcoin saat jual massal, dan kemudian mengungkap telah menjual semua aset kriptonya.",
+      "sumber": "Bitcoin News",
+      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-told-followers-buy-dip-dumped-his-crypto-2026/",
+      "waktu_utc": "2027-01-01T19:00:00Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 40,
+      "sentimen": "bearish",
+      "kekuatan": 2,
+      "horizon": "langsung",
+      "status_kepastian": "dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Robert Kiyosaki"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "fe9bef154b58",
+      "judul": "Bitcoin (BTC) ETF Outflows Hit $1.54B in December, Sealing a $7.29B Loss - Cryptonews.net",
+      "judul_id": "Arus Keluar ETF Bitcoin (BTC) Sentuh $1,54B di Desember, Total Rugi $7,29B",
+      "ringkasan_id": "Arus keluar dari ETF Bitcoin mencapai $1,54 miliar pada Desember, menutup kerugian tahunan sebesar $7,29 miliar.",
+      "sumber": "Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wbDNNTlFIN3k5NVZGOENpMENlYW1WSEVYRUVlSUZTQndPX0hoLTkwdzJId2lzcDEwd2JaQW9sekxfbWRmd19zYkk2cmdoZTNyUUctS0duUjY?oc=5",
+      "waktu_utc": "2027-01-01T17:28:50Z",
+      "kategori": "etf",
+      "relevansi_btc": 85,
+      "sentimen": "bearish",
+      "kekuatan": 4,
+      "horizon": "langsung",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": "supply_demand",
+      "mekanisme": "Arus keluar ETF Bitcoin mencapai $1.54B di Desember → penjualan Bitcoin oleh pengelola ETF untuk likuiditas → tekanan pasokan di pasar spot.",
+      "entitas": [],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": -0.4,
+      "catatan_reaksi": "Harga bergerak searah sentimen; kemungkinan sudah tercermin di harga."
+    },
+    {
+      "id": "4b175f0372ae",
+      "judul": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "judul_id": "Bitcoin Bertarung di $50K saat Saham AS Turun di Sesi Dagang Terakhir 2026",
+      "ringkasan_id": "Bitcoin berusaha menutup candle tahunan di atas level psikologis kunci sementara saham AS melemah memasuki sesi perdagangan terakhir tahun di Wall Street.",
+      "sumber": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "waktu_utc": "2026-12-31T17:32:01Z",
+      "kategori": "makro",
+      "relevansi_btc": 70,
+      "sentimen": "netral",
+      "kekuatan": 2,
+      "horizon": "pendek",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [],
+      "sudah_priced_in": "ya",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 2,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "e5d8c2e747f5",
+      "judul": "Here’s why another 25% hike could be next for Canton Network’s CC",
+      "judul_id": "Alasan Potensi Kenaikan 25% Berikutnya untuk CC dari Canton Network",
+      "ringkasan_id": "Pasar kripto menyaksikan likuidasi lebih dari $750 juta dalam 24 jam terakhir, terutama pada posisi short.",
+      "sumber": "AMBCrypto",
+      "url": "https://ambcrypto.com/heres-why-another-25-hike-could-be-next-for-canton-networks-cc/",
+      "waktu_utc": "2026-12-31T21:00:20Z",
+      "kategori": "teknologi",
+      "relevansi_btc": 65,
+      "sentimen": "netral",
+      "kekuatan": 3,
+      "horizon": "pendek",
+      "status_kepastian": "belum_dikonfirmasi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Canton Network"
+      ],
+      "sudah_priced_in": "tidak",
+      "tipe_klaim": "prediktif",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    },
+    {
+      "id": "cd72167bb28c",
+      "judul": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+      "judul_id": "Wall Street Salah Tafsir Bitcoin di 2026 dan Sudah Buat Prediksi untuk 2027",
+      "ringkasan_id": "Hampir semua perusahaan kripto dan manajer aset memasuki 2026 dengan argumen bahwa Bitcoin telah melampaui siklus empat tahunnya, namun harga justru turun ke level terendah dalam hampir tiga tahun.",
+      "sumber": "CryptoSlate",
+      "url": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
+      "waktu_utc": "2027-01-01T12:30:23Z",
+      "kategori": "adopsi",
+      "relevansi_btc": 60,
+      "sentimen": "netral",
+      "kekuatan": 3,
+      "horizon": "struktural",
+      "status_kepastian": "sudah_terjadi",
+      "jalur_transmisi": null,
+      "mekanisme": null,
+      "entitas": [
+        "Wall Street"
+      ],
+      "sudah_priced_in": "sebagian",
+      "tipe_klaim": "faktual",
+      "kredibilitas_sumber": 3,
+      "jumlah_konfirmasi": 1,
+      "reaksi_harga_1j": null,
+      "catatan_reaksi": null
+    }
+  ],
+  "statements": [
+    {
+      "id": "st44e3ffc084",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump mengeluarkan peringatan serius sebesar $16.1 triliun terhadap The Fed yang dikatakan akan 'menghancurkan kekayaan kita'.",
+      "topik": "moneter",
+      "sikap_kripto": "mendukung",
+      "dampak_btc": "bullish",
+      "kekuatan": 4,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "likuiditas",
+      "mekanisme": "Kritik terhadap kebijakan The Fed dapat meningkatkan ekspektasi pelonggaran moneter atau kehilangan kepercayaan pada mata uang fiat, yang mendorong aliran modal ke aset alternatif seperti Bitcoin.",
+      "relevansi_btc": 80,
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQUtoOUtqU1lpckVNMWZKTGdCcUx5TTZ0Y3lkN1JVTEg1aThMX1hFVEtnaWl2ZDUxUVE0U2FobnNYWTF3VnNsOVRibXljeWFVY0RiTXJzTU9VNWpoRVAtdkR4RzRjVHRodFhZakVrS3RSYWR1WW05SHFMb0pmMTJZclFaM0twOF9UNFRLeDVWdVlCSW5veWFKZXpVRzhmNVlfb0UzbFFnRU96bElpdEZBYldVTEsyNTdLek4zUWRWRnY4Qko3eUV1QmtDdU9LaGRmbVVZTVRaTmpHbDJhYXNEUTRtU1A3Z0tVeElMUGIwNTFoTTlxZnFKUWYzdWhsMmg1NVM5cGV0WENfSm9sUVE?oc=5",
+      "sumber": "Forbes",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T12:30:18Z"
+    },
+    {
+      "id": "st79e695d6b2",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump menyebut Fed sebagai musuh AS.",
+      "topik": "moneter",
+      "sikap_kripto": "mendukung",
+      "dampak_btc": "bullish",
+      "kekuatan": 4,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "likuiditas",
+      "mekanisme": "Kritik terhadap Fed dapat menekan bank sentral untuk menjaga kebijakan moneter yang lebih longgar, yang mendukung likuiditas dan aset seperti Bitcoin.",
+      "relevansi_btc": 70,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWVZwcUlKblZRV0ZzUnZ0bDRTRE9hSlYybnI0UmNvdGlhLUJaWGw3SlNzenVWTzMxbVdtdXlhckYzYXp0YmN4ZGRWLW5EVzl4bC1SYW1aNDNDaHdxN2t3b1J2M2ViTno0R1RhLUxwT3UyNlRhUUY3REtCNGU3UEFRTmdJWEkxcEpyZDM0b0NIWjNVbXAzTzVFOG1YQlRhZzRGaklkczBLZzJVbDdLTjczVzZJQkJqbGfSAbwBQVVfeXFMUDR0Z0Y3SmkzYW9zclBJR1liN1hHYWJlR2hsdDdWUmk4YUI1WERieXlyTUY4U2VLQ1JIZlRRZ3E2Qi1palg3QmJvMzNxUVBjbkZpZ0JabktuWjl2LVdHS3RjdGlyNmhVc2lzMFNRU0h5bEdJOGVhcnlzSGFrQUJmQ3JaNGpzSW11b3YyWXpELVFweUF2Ni1pQzd4am5ONVpOTUdQX0ZSYUdvc2U4QWtsY3RZY1lnaWFNcHpTNTc?oc=5",
+      "sumber": "The Hill",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2026-12-31T18:10:00Z"
+    },
+    {
+      "id": "st52bfaa12cf",
+      "tokoh": "Carney",
+      "kutipan": "'We will not hesitate to take appropriate actions'",
+      "ringkasan": "Carney memperingatkan Trump bahwa Kanada tidak akan ragu mengambil tindakan yang tepat sebagai respons atas tarif mobil 35%.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 3,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": null,
+      "mekanisme": "Eskalasi perang dagang dapat meningkatkan ketidakpastian pasar global dan mengurangi risk appetite investor terhadap aset berisiko seperti Bitcoin.",
+      "relevansi_btc": 60,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0ctQzUtVXExUjJlV1RJZ2VJMlRON3NPdVBFYXY1b2xjTnFJSnZ4MkJZUXdSUnFxT0pDU2Q0X1puMW53akZGT29wMnJaMTZjOEZGNFNNNjZXQm5ZNnBTSUVwakVQUFNkaE5kdUFEM0pQMGJFbTk2UkNsX0RaYlJQN182bG5KempPbHZWUFBxVzRxdw?oc=5",
+      "sumber": "Investor Junkie",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T20:38:24Z"
+    },
+    {
+      "id": "stc5e6f9f073",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump meningkatkan tarif impor mobil dari Kanada menjadi 35% dari sebelumnya 25%.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 3,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": null,
+      "mekanisme": "Kebijakan proteksionis dapat memicu ketegangan perdagangan dan ketidakpastian ekonomi, yang menekan sentimen investor terhadap aset berisiko.",
+      "relevansi_btc": 60,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0pkdHM0WmxmeS1KVk00a3pVdHlfYkdxNDc5eU9FSlpHTUtPamh6NERvTDBSMFlMQ1NXY0U3MWNwN2pyUXEzZXIzTFVuTWR2WXFOUWhQeUlqN3V0dTJfMWVlc2g4dk5ZZlFWcnBGNTVIRHNWV29YOTNEYVEtTkF1c2ZTU1RaREY2UlljLWYxaENuaU9OblFvTkxGU3VGTkFLQ0R1Rmp0S01jR2haWDF0d3VaS0lLLXAwODVLc2tmVnhRX24tT0JzMURzOS0?oc=5",
+      "sumber": "Anchorage Daily News",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T17:04:42Z"
+    },
+    {
+      "id": "st8cee63f39f",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump kembali memicu perang dagang dengan menaikkan tarif AS untuk mobil Kanada.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 3,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": null,
+      "mekanisme": "Perang dagang meningkatkan risiko ekonomi global dan dapat menyebabkan investor menghindari aset berisiko tinggi seperti Bitcoin.",
+      "relevansi_btc": 60,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWll5cUZkenpVUlduN2R2NFgxTmgzSm1wUGk4d1BJQ3JJN2NmS1FnVTA0ZnVMaWRXUW0tVVlfOThadVYxQXFLUTVRd0d6bU1DM21ERjVaM3lSSmhvTjRMYUNGMUNWaS0wNmloLV96R294N1RVMUQxRVAwcWE1YzVkaFYxUFdoR09zOWpqMTItNTQxdDh4aE1nM2J5UjdrNnpqS2pCVkRlb1ZWMU9nSDJJa2xzY1lWZ0RrTnc?oc=5",
+      "sumber": "The Irish Times",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T08:22:34Z"
+    },
+    {
+      "id": "st17bdfd76aa",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Harga tembaga melonjak setelah pengumuman tarif Trump.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 3,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": "risk_appetite",
+      "mekanisme": "Pengumuman tarif baru meningkatkan ketidakpastian perdagangan dan dapat mengurangi selera risiko investor, yang berdampak negatif pada aset berisiko seperti Bitcoin.",
+      "relevansi_btc": 40,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
+      "sumber": "Axios",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2026-12-31T14:50:39Z"
+    },
+    {
+      "id": "st070da7cd06",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump berencana menggandakan tarif untuk kabinet dapur dan meja rias menjadi 50%.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 2,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": null,
+      "mekanisme": "Kenaikan tarif pada sektor tertentu dapat berkontribusi pada ketegangan perdagangan dan tekanan inflasi, yang berdampak negatif pada sentimen pasar risiko.",
+      "relevansi_btc": 50,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
+      "sumber": "Bloomberg.com",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T05:04:00Z"
+    },
+    {
+      "id": "st67dd20dbb4",
+      "tokoh": "Trump",
+      "kutipan": null,
+      "ringkasan": "Trump mengumumkan tarif 15 persen untuk impor tembaga ke AS.",
+      "topik": "tarif",
+      "sikap_kripto": "netral",
+      "dampak_btc": "bearish",
+      "kekuatan": 2,
+      "status": "dilaporkan_media",
+      "jalur_transmisi": null,
+      "mekanisme": "Tarif pada komoditas penting seperti tembaga dapat meningkatkan biaya produksi dan ketidakpastian ekonomi, mengurangi minat investor pada aset spekulatif.",
+      "relevansi_btc": 50,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
+      "sumber": "Al Jazeera",
+      "jenis_sumber": "media",
+      "terkonfirmasi_media": null,
+      "waktu_utc": "2027-01-01T01:52:54Z"
+    }
+  ],
+  "aggregate": {
+    "sentiment_score": -78.0,
+    "sentiment_label": "bearish kuat",
+    "rasio_faktual": 0.76,
+    "jumlah_dinilai": 25,
+    "dominant_themes": [
+      "eskalasi geopolitik Timur Tengah",
+      "arus keluar ETF Bitcoin AS",
+      "lingkungan makro dengan dolar dan yield tinggi"
+    ],
+    "narrative_shift": "Dibanding periode sebelumnya, narasi pasar bergeser dari fokus regulasi dan teknologi (seperti kekhawatiran AI/kuantum dan CLARITY Act) menuju kombinasi tekanan geopolitik Timur Tengah dan kekecewaan terhadap kinerja ETF Bitcoin AS yang mencatat arus keluar tahunan pertama $7,3 miliar. Skor sentimen berita melemah tajam dari -53 ke -78 dan indeks Fear & Greed turun ke 12, menandai transisi dari kekhawatiran terukur menjadi fase ketakutan ekstrem, sementara data on-chain justru mulai menandakan v"
+  },
+  "calendar": [
+    {
+      "waktu_utc": "2027-01-13T12:30:00Z",
+      "waktu_wib": "13 Jan · 19:30 WIB",
+      "hari": "Rabu",
+      "nama": "Rilis CPI AS",
+      "kategori": "cpi",
+      "dampak": "tinggi",
+      "perkiraan": true,
+      "jam_lagi": 273.0,
+      "relevansi_kripto": 5,
+      "jalur": "Angka CPI yang lebih tinggi dari perkiraan -> ekspektasi suku bunga Fed yang lebih tinggi untuk lebih lama -> dolar AS menguat dan likuiditas global mengetat -> tekanan jual pada aset berisiko termasuk Bitcoin.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2027-01-29T08:00:00Z",
+      "waktu_wib": "29 Jan · 15:00 WIB",
+      "hari": "Jumat",
+      "nama": "Expiry opsi bulanan Deribit",
+      "kategori": "opsi",
+      "dampak": "menengah",
+      "perkiraan": false,
+      "jam_lagi": 652.5,
+      "relevansi_kripto": 4,
+      "jalur": "Expiry opsi besar dengan max pain di 49500 -> potensi tarikan harga (pin risk) mendekati level tersebut menjelang expiry -> peningkatan volatilitas harga BTC di sekitar waktu expiry.",
+      "arah": "dua_arah"
+    },
+    {
+      "waktu_utc": "2027-01-29T12:30:00Z",
+      "waktu_wib": "29 Jan · 19:30 WIB",
+      "hari": "Jumat",
+      "nama": "Rilis PCE inti AS",
+      "kategori": "pce",
+      "dampak": "menengah",
+      "perkiraan": true,
+      "jam_lagi": 657.0,
+      "relevansi_kripto": 5,
+      "jalur": "Angka PCE inti sebagai tolok ukur inflasi favorit Fed -> mempengaruhi ekspektasi jalur kebijakan moneter Fed -> mengubah biaya modal dan selera risiko investor -> berdampak pada aliran modal ke aset seperti Bitcoin.",
+      "arah": "dua_arah"
+    }
+  ],
+  "conflicts": [
+    {
+      "tipe": "anomali_reaksi",
+      "keterangan": "Berita bearish berdampak besar (\"Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Start\") diikuti pergerakan harga +0,79% pada jam berikutnya — berlawanan arah."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Berita ETF Bitcoin yang jelas bearish ('Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows') justru diikuti kenaikan harga sekitar 0,79% pada jam berikutnya, menunjukkan respons jangka sangat pendek pasar tidak selalu searah narasi utama."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "MVRV di sekitar 0,96 (di bawah 1) dan indeks Fear & Greed di zona 'Ketakutan Ekstrem' biasanya historis dekat fase akumulasi, namun secara teknikal tren harian masih jelas turun dengan harga di bawah semua EMA utama."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Rasio taker buy/sell sekitar 1,134 menunjukkan aliran agresif cenderung ke beli dalam 24 jam terakhir, tetapi harga tetap turun dan sinyal open interest mengindikasikan likuidasi long, menandakan pembelian di bawah sejauh ini belum cukup mengimbangi arus keluar posisi long."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Put/call ratio opsi di 0,774 (lebih banyak call daripada put) memberi kesan positioning yang tidak terlalu defensif, bertentangan dengan sentimen berita agregat yang sangat bearish dan indeks ketakutan ekstrem di pasar spot."
+    },
+    {
+      "tipe": "catatan_ai",
+      "keterangan": "Sinyal penolakan bawah kuat di candle harian (wick bawah jauh lebih panjang dari badan) mengindikasikan permintaan aktif di area rendah, namun On-Balance Volume (OBV) yang terus menurun dan sinyal 'long_liquidation' masih menegaskan dominasi arus keluar dari sisi beli."
+    }
+  ],
+  "diff_vs_previous": {
+    "tersedia": true,
+    "dibanding": "1 Januari 2027, 10:54 WIB",
+    "harga": {
+      "sekarang": 47291.4,
+      "sebelumnya": 49288.5,
+      "selisih": -1997.1,
+      "selisih_pct": -4.05
+    },
+    "sentimen": {
+      "sekarang": -78.0,
+      "sebelumnya": -52.7,
+      "selisih": -25.3,
+      "selisih_pct": 48.01
+    },
+    "funding_rate": {
+      "sekarang": 5e-06,
+      "sebelumnya": 9e-06,
+      "selisih": -4e-06,
+      "selisih_pct": -39.93
+    },
+    "fear_greed": {
+      "sekarang": 12,
+      "sebelumnya": 19,
+      "selisih": -7,
+      "selisih_pct": -36.84
+    },
+    "rsi_1d": {
+      "sekarang": 42.7,
+      "sebelumnya": 48.2,
+      "selisih": -5.5,
+      "selisih_pct": -11.41
+    },
+    "tema_baru": [
+      "arus keluar ETF Bitcoin AS",
+      "eskalasi geopolitik Timur Tengah",
+      "lingkungan makro dengan dolar dan yield tinggi"
+    ],
+    "tema_hilang": [
+      "makro",
+      "regulasi",
+      "teknologi"
+    ],
+    "berita_baru": 22,
+    "ringkasan": [
+      "Harga turun 4,05% sejak brief sebelumnya.",
+      "Skor sentimen berita melemah dari -53 ke -78.",
+      "Fear & Greed turun 7 poin ke 12.",
+      "Tema baru muncul: arus keluar ETF Bitcoin AS, eskalasi geopolitik Timur Tengah, lingkungan makro dengan dolar dan yield tinggi.",
+      "Tema yang mereda: makro, regulasi, teknologi.",
+      "22 berita baru masuk daftar pantauan."
+    ]
+  },
+  "ai": {
+    "narrative": "Bitcoin diperdagangkan sekitar $47.291, turun 4,11% dalam 24 jam, dengan rentang harian antara $49.657 dan $46.398. Harga kini berada sedikit di bawah pivot harian $48.014 dan cukup dekat dengan support intraday $46.372, sekaligus hampir tepat di sekitar rata-rata Bollinger tengah $47.362 dan VWAP harian $47.032. Secara tren, BTC masih berada di bawah seluruh EMA utama (20/50/100/200 hari), sehingga kenaikan jangka pendek tetap dikategorikan sebagai pantulan dalam tren turun, bukan pembalikan yang sudah matang.\n\nDalam 24 jam terakhir, BTC turun sekitar 4,11% dengan besaran yang masih selevel volatilitas hariannya yang biasa. Penurunan ini didorong terutama oleh penutupan posisi long, termasuk sebagian yang terkena penjualan paksa saat harga menembus ke area $47.000–$46.000, bukan oleh gelombang posisi jual baru yang agresif. Open interest hanya turun tipis sekitar 0,04% sementara tercatat penjualan paksa long sekitar $4,66 juta versus hanya $0,78 juta di sisi short, menggambarkan proses pembersihan posisi long yang kepanjangan di tengah likuiditas tipis libur Tahun Baru. Karakter seperti ini cenderung mereda setelah posisi yang paling rapuh selesai tersapu, tetapi selama tren harian masih turun, setiap pantulan tetap berisiko dimanfaatkan untuk menjual.\n\nRantai penyebab utama hari ini datang dari geopolitik: serangan baru AS dan Israel ke Iran dan respons rudal dari Teheran memicu kekhawatiran perang kawasan yang lebih luas. Sejumlah laporan menegaskan bahwa 'US-Israel strikes on Iran wipe out Bitcoin’s New Year recovery' dan 'Bitcoin sinks to $47,000 after U.S. unleashes fresh attacks on Iran', sementara harga minyak disebut melonjak di perdagangan lepas pantai. Eskalasi semacam ini biasanya memicu mode penghindaran risiko: kekhawatiran atas lonjakan harga energi → ekspektasi inflasi lebih bandel → risiko bank sentral menjaga suku bunga tinggi lebih lama → investor mengurangi eksposur ke aset berisiko tinggi seperti kripto.\n\nDi saat yang sama, narasi bahwa ETF spot Bitcoin AS mencatat tahun pertama dengan arus keluar bersih sebesar $7,3 miliar menekan persepsi dukungan institusional. Berita bahwa ETF menarik $155,9 juta di pekan terakhir 2026 dan total rugi $7,3 miliar sepanjang tahun mengirim sinyal bahwa saluran permintaan terbesar untuk Bitcoin di pasar tradisional sedang dalam fase pengetatan, selaras dengan data terbaru arus ETF harian sekitar -$32,4 juta. Ini memperkuat pesan: konflik naik persis ketika penopang institusional sedang melemah.\n\nKonteks makro memperburuk situasi. Indeks dolar naik ke 107,44 (naik 0,41%), yield obligasi 10 tahun AS melonjak ke 5,2% (naik 2,85%), sementara Nasdaq dan S&P 500 masing-masing turun sekitar 0,96% dan 0,9%, dengan VIX naik 5,17% ke 17,69. Kombinasi dolar kuat, biaya modal tinggi, dan saham yang terkoreksi adalah resep klasik tekanan pada aset berisiko, termasuk Bitcoin. Di atas itu, artikel mengenai klaim pengangguran AS yang rendah (188 ribu) dan diskusi potensi siklus kenaikan suku bunga yang lebih panjang menjaga bayangan kebijakan moneter ketat tetap menggantung.\n\nSemua ini terjadi di jeda akhir pekan ketika bursa dan ETF AS tutup, sehingga yang bereaksi duluan hanya pasar kripto spot dan derivatif. Dengan volume candle harian baru sekitar 21% dari rata-rata 20 hari dan sinyal 'likuidasi posisi beli (long)' pada open interest, penurunan hari ini terlihat sebagai kombinasi: guncangan berita geopolitik dan ETF yang memicu pembersihan posisi long di tengah likuiditas tipis, bukan perubahan struktural mendadak di sisi fundamental on-chain (yang justru menunjukkan MVRV sekitar 0,96, artinya harga sudah di bawah rata-rata biaya perolehan investor jangka menengah).\n\nData pendukung: Penurunan harga 4,11% dalam 24 jam berlangsung dengan likuidasi long sekitar $4,66 juta versus likuidasi short $0,78 juta dalam 3,3 jam terakhir, sementara open interest hanya turun tipis 0,04% — konsisten dengan narasi penutupan dan penjualan paksa posisi long, bukan serangan short besar-besaran.; ETF spot Bitcoin AS mengakhiri 2026 dengan arus keluar bersih sekitar $7,3 miliar dan outflow harian terbaru sekitar $32,4 juta, menandakan pelemahan permintaan institusional pada saat yang sama ketika harga turun lebih dari 43% sepanjang tahun dan kini kembali di kisaran $47.000.; Indeks dolar berada di 107,44 (+0,41%), yield UST 10 tahun di 5,2% (+2,85%), sementara Nasdaq dan S&P 500 masing-masing turun 0,96% dan 0,9%, serta VIX naik ke 17,69 (+5,17%) — konfigurasi khas lingkungan 'risk-off' yang biasanya menekan aset berisiko seperti Bitcoin.; Indeks Fear & Greed kripto turun dari 19 ke 12 dan masuk zona 'Ketakutan Ekstrem', sementara rasio MVRV on-chain di sekitar 0,96 (di bawah 1) menunjukkan banyak pemegang berada dekat atau di bawah harga perolehan, kondisi yang historisnya sering bertepatan dengan fase kapitulasi atau akumulasi jangka menengah.\n\nDi sisi bawah, support struktural utama berada di sekitar $42.511 dan $40.787, yang berdekatan dengan titik rendah struktur harga beberapa bulan terakhir. Area ini juga tidak jauh di atas batas pembatalan skenario naik sekitar $41.289; penembusan bersih ke bawah rentang $42.500–$41.000 akan menandakan tekanan jual jangka menengah mengambil alih penuh dan membuka risiko uji lebih dalam. Bollinger band bawah di sekitar $43.603 menjadi kisi pertahanan pertama sebelum zona support besar tersebut.\n\nKe atas, resistance terdekat berada di sekitar $50.710 (sejalan dengan level pivot-resistance dan area yang disebut sebagai konfirmasi pembatalan skenario turun lebih jauh di sekitar $51.933), kemudian $55.134 dan $57.960. Selama BTC tertahan di bawah kisaran $50.700–$52.000 dan tetap di bawah EMA 20 hari sekitar $48.622, tren harian secara teknikal masih dikategorikan turun dan kenaikan ke area itu lebih mirip uji ulang supply. Penutupan harian kuat di atas zona ini akan menjadi sinyal pertama bahwa tekanan jual mulai gagal mempertahankan kendali.\n\nYang perlu diwaspadai: Ada dua hal besar yang belum sepenuhnya tercermin di harga. Pertama, sebagian besar kabar negatif (eskalasi Iran, narasi ETF rugi $7,3 miliar, kegagalan CLARITY Act, serta serangkaian berita tarif dan perang dagang dari Trump) mendarat di jeda akhir pekan, ketika ETF dan bursa saham AS tutup. Ini berarti reaksi dari arus institusi tradisional — baik berupa penarikan dana lanjutan maupun justru pembelian di harga lebih rendah — baru akan terlihat setelah pasar AS buka kembali.\n\nKedua, kalender makro ke depan tetap padat: rilis CPI AS pada 13 Januari dan PCE inti pada 29 Januari akan langsung mempengaruhi harapan jalur suku bunga Fed. Jika data inflasi kembali di atas perkiraan, rantainya sederhana: inflasi lebih tinggi → ekspektasi 'suku bunga tinggi lebih lama' menguat → dolar dan yield berpotensi naik lagi → tekanan jual tambahan pada aset berisiko, termasuk Bitcoin. Di sisi derivatif, expiry opsi terdekat dengan 'max pain' di sekitar $49.500 berpotensi menambah volatilitas jangka pendek jika harga ditarik mendekati level tersebut menjelang jatuh tempo, meski sejauh ini put/call ratio sekitar 0,774 belum menunjukkan lindung nilai ekstrem ke arah turun.\n\nPenurunan BTC sekitar 4% hari ini lebih terlihat sebagai kombinasi guncangan geopolitik Timur Tengah dan pembersihan posisi long di tengah narasi arus keluar ETF, yang semuanya terjadi dalam konteks makro dolar kuat dan yield tinggi. Secara teknikal, tren harian masih turun dan resistance penting kini bergeser ke kisaran $50.000–$52.000, sementara zona $42.000–$41.000 menjadi penentu apakah tekanan jual akan bertransformasi menjadi fase kapitulasi yang lebih dalam. Bagi investor jangka menengah, kondisi valuasi on-chain yang sudah di bawah biaya perolehan dan sentimen 'ketakutan ekstrem' menyarankan untuk tetap fokus pada level-level besar dan jalur data makro, alih-alih mencoba menebak setiap ayunan intrahari.",
+    "bagian": {
+      "judul": "BTC turun 4% ke $47.000 terseret konflik Iran dan arus keluar ETF",
+      "posisi_harga": "Bitcoin diperdagangkan sekitar $47.291, turun 4,11% dalam 24 jam, dengan rentang harian antara $49.657 dan $46.398. Harga kini berada sedikit di bawah pivot harian $48.014 dan cukup dekat dengan support intraday $46.372, sekaligus hampir tepat di sekitar rata-rata Bollinger tengah $47.362 dan VWAP harian $47.032. Secara tren, BTC masih berada di bawah seluruh EMA utama (20/50/100/200 hari), sehingga kenaikan jangka pendek tetap dikategorikan sebagai pantulan dalam tren turun, bukan pembalikan yang sudah matang.",
+      "karakter_pergerakan": "Dalam 24 jam terakhir, BTC turun sekitar 4,11% dengan besaran yang masih selevel volatilitas hariannya yang biasa. Penurunan ini didorong terutama oleh penutupan posisi long, termasuk sebagian yang terkena penjualan paksa saat harga menembus ke area $47.000–$46.000, bukan oleh gelombang posisi jual baru yang agresif. Open interest hanya turun tipis sekitar 0,04% sementara tercatat penjualan paksa long sekitar $4,66 juta versus hanya $0,78 juta di sisi short, menggambarkan proses pembersihan posisi long yang kepanjangan di tengah likuiditas tipis libur Tahun Baru. Karakter seperti ini cenderung mereda setelah posisi yang paling rapuh selesai tersapu, tetapi selama tren harian masih turun, setiap pantulan tetap berisiko dimanfaatkan untuk menjual.",
+      "penyebab": "Rantai penyebab utama hari ini datang dari geopolitik: serangan baru AS dan Israel ke Iran dan respons rudal dari Teheran memicu kekhawatiran perang kawasan yang lebih luas. Sejumlah laporan menegaskan bahwa 'US-Israel strikes on Iran wipe out Bitcoin’s New Year recovery' dan 'Bitcoin sinks to $47,000 after U.S. unleashes fresh attacks on Iran', sementara harga minyak disebut melonjak di perdagangan lepas pantai. Eskalasi semacam ini biasanya memicu mode penghindaran risiko: kekhawatiran atas lonjakan harga energi → ekspektasi inflasi lebih bandel → risiko bank sentral menjaga suku bunga tinggi lebih lama → investor mengurangi eksposur ke aset berisiko tinggi seperti kripto.\n\nDi saat yang sama, narasi bahwa ETF spot Bitcoin AS mencatat tahun pertama dengan arus keluar bersih sebesar $7,3 miliar menekan persepsi dukungan institusional. Berita bahwa ETF menarik $155,9 juta di pekan terakhir 2026 dan total rugi $7,3 miliar sepanjang tahun mengirim sinyal bahwa saluran permintaan terbesar untuk Bitcoin di pasar tradisional sedang dalam fase pengetatan, selaras dengan data terbaru arus ETF harian sekitar -$32,4 juta. Ini memperkuat pesan: konflik naik persis ketika penopang institusional sedang melemah.\n\nKonteks makro memperburuk situasi. Indeks dolar naik ke 107,44 (naik 0,41%), yield obligasi 10 tahun AS melonjak ke 5,2% (naik 2,85%), sementara Nasdaq dan S&P 500 masing-masing turun sekitar 0,96% dan 0,9%, dengan VIX naik 5,17% ke 17,69. Kombinasi dolar kuat, biaya modal tinggi, dan saham yang terkoreksi adalah resep klasik tekanan pada aset berisiko, termasuk Bitcoin. Di atas itu, artikel mengenai klaim pengangguran AS yang rendah (188 ribu) dan diskusi potensi siklus kenaikan suku bunga yang lebih panjang menjaga bayangan kebijakan moneter ketat tetap menggantung.\n\nSemua ini terjadi di jeda akhir pekan ketika bursa dan ETF AS tutup, sehingga yang bereaksi duluan hanya pasar kripto spot dan derivatif. Dengan volume candle harian baru sekitar 21% dari rata-rata 20 hari dan sinyal 'likuidasi posisi beli (long)' pada open interest, penurunan hari ini terlihat sebagai kombinasi: guncangan berita geopolitik dan ETF yang memicu pembersihan posisi long di tengah likuiditas tipis, bukan perubahan struktural mendadak di sisi fundamental on-chain (yang justru menunjukkan MVRV sekitar 0,96, artinya harga sudah di bawah rata-rata biaya perolehan investor jangka menengah).",
+      "data_pendukung": [
+        "Penurunan harga 4,11% dalam 24 jam berlangsung dengan likuidasi long sekitar $4,66 juta versus likuidasi short $0,78 juta dalam 3,3 jam terakhir, sementara open interest hanya turun tipis 0,04% — konsisten dengan narasi penutupan dan penjualan paksa posisi long, bukan serangan short besar-besaran.",
+        "ETF spot Bitcoin AS mengakhiri 2026 dengan arus keluar bersih sekitar $7,3 miliar dan outflow harian terbaru sekitar $32,4 juta, menandakan pelemahan permintaan institusional pada saat yang sama ketika harga turun lebih dari 43% sepanjang tahun dan kini kembali di kisaran $47.000.",
+        "Indeks dolar berada di 107,44 (+0,41%), yield UST 10 tahun di 5,2% (+2,85%), sementara Nasdaq dan S&P 500 masing-masing turun 0,96% dan 0,9%, serta VIX naik ke 17,69 (+5,17%) — konfigurasi khas lingkungan 'risk-off' yang biasanya menekan aset berisiko seperti Bitcoin.",
+        "Indeks Fear & Greed kripto turun dari 19 ke 12 dan masuk zona 'Ketakutan Ekstrem', sementara rasio MVRV on-chain di sekitar 0,96 (di bawah 1) menunjukkan banyak pemegang berada dekat atau di bawah harga perolehan, kondisi yang historisnya sering bertepatan dengan fase kapitulasi atau akumulasi jangka menengah."
+      ],
+      "peta_level": "Di sisi bawah, support struktural utama berada di sekitar $42.511 dan $40.787, yang berdekatan dengan titik rendah struktur harga beberapa bulan terakhir. Area ini juga tidak jauh di atas batas pembatalan skenario naik sekitar $41.289; penembusan bersih ke bawah rentang $42.500–$41.000 akan menandakan tekanan jual jangka menengah mengambil alih penuh dan membuka risiko uji lebih dalam. Bollinger band bawah di sekitar $43.603 menjadi kisi pertahanan pertama sebelum zona support besar tersebut.\n\nKe atas, resistance terdekat berada di sekitar $50.710 (sejalan dengan level pivot-resistance dan area yang disebut sebagai konfirmasi pembatalan skenario turun lebih jauh di sekitar $51.933), kemudian $55.134 dan $57.960. Selama BTC tertahan di bawah kisaran $50.700–$52.000 dan tetap di bawah EMA 20 hari sekitar $48.622, tren harian secara teknikal masih dikategorikan turun dan kenaikan ke area itu lebih mirip uji ulang supply. Penutupan harian kuat di atas zona ini akan menjadi sinyal pertama bahwa tekanan jual mulai gagal mempertahankan kendali.",
+      "yang_diwaspadai": "Ada dua hal besar yang belum sepenuhnya tercermin di harga. Pertama, sebagian besar kabar negatif (eskalasi Iran, narasi ETF rugi $7,3 miliar, kegagalan CLARITY Act, serta serangkaian berita tarif dan perang dagang dari Trump) mendarat di jeda akhir pekan, ketika ETF dan bursa saham AS tutup. Ini berarti reaksi dari arus institusi tradisional — baik berupa penarikan dana lanjutan maupun justru pembelian di harga lebih rendah — baru akan terlihat setelah pasar AS buka kembali.\n\nKedua, kalender makro ke depan tetap padat: rilis CPI AS pada 13 Januari dan PCE inti pada 29 Januari akan langsung mempengaruhi harapan jalur suku bunga Fed. Jika data inflasi kembali di atas perkiraan, rantainya sederhana: inflasi lebih tinggi → ekspektasi 'suku bunga tinggi lebih lama' menguat → dolar dan yield berpotensi naik lagi → tekanan jual tambahan pada aset berisiko, termasuk Bitcoin. Di sisi derivatif, expiry opsi terdekat dengan 'max pain' di sekitar $49.500 berpotensi menambah volatilitas jangka pendek jika harga ditarik mendekati level tersebut menjelang jatuh tempo, meski sejauh ini put/call ratio sekitar 0,774 belum menunjukkan lindung nilai ekstrem ke arah turun.",
+      "kesimpulan": "Penurunan BTC sekitar 4% hari ini lebih terlihat sebagai kombinasi guncangan geopolitik Timur Tengah dan pembersihan posisi long di tengah narasi arus keluar ETF, yang semuanya terjadi dalam konteks makro dolar kuat dan yield tinggi. Secara teknikal, tren harian masih turun dan resistance penting kini bergeser ke kisaran $50.000–$52.000, sementara zona $42.000–$41.000 menjadi penentu apakah tekanan jual akan bertransformasi menjadi fase kapitulasi yang lebih dalam. Bagi investor jangka menengah, kondisi valuasi on-chain yang sudah di bawah biaya perolehan dan sentimen 'ketakutan ekstrem' menyarankan untuk tetap fokus pada level-level besar dan jalur data makro, alih-alih mencoba menebak setiap ayunan intrahari."
+    },
+    "narrative_singkat": "Bitcoin diperdagangkan sekitar $47.291, turun 4,11% dalam 24 jam, dengan rentang harian antara $49.657 dan $46.398. Harga kini berada sedikit di bawah pivot harian $48.014 dan cukup dekat dengan support intraday $46.372, sekaligus hampir tepat di sekitar rata-rata Bollinger tengah $47.362 dan VWAP harian $47.032. Secara tren, BTC masih berada di bawah seluruh EMA utama (20/50/100/200 hari), sehingga kenaikan jangka pendek tetap dikategorikan sebagai pantulan dalam tren turun, bukan pembalikan yang sudah matang.",
+    "penyebab_pergerakan": [
+      {
+        "faktor": "Eskalasi konflik AS–Israel–Iran dan kekhawatiran perang kawasan mendorong investor masuk mode penghindaran risiko dan mengurangi eksposur ke aset berisiko seperti Bitcoin.",
+        "arah": "turun",
+        "keyakinan": "tinggi",
+        "dasar": "Beberapa laporan sekaligus ('Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran', 'US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery', dan lain-lain) mengaitkan penurunan lebih dari 4% BTC pada hari pertama 2027 langsung dengan serangan militer baru ke Iran dan respons rud"
+      },
+      {
+        "faktor": "Narasi ETF spot Bitcoin AS mencatat tahun pertama dengan arus keluar bersih $7,3 miliar, menekan persepsi dukungan institusional.",
+        "arah": "turun",
+        "keyakinan": "sedang",
+        "dasar": "Beberapa artikel menyoroti ETF Bitcoin AS kehilangan $7,3 miliar sepanjang 2026, dengan outflow pekan terakhir $155,9 juta dan data terbaru arus -$32,4 juta; ini mengindikasikan penyedia ETF harus menjual BTC untuk memenuhi penebusan, menambah pasokan jual di pasar dan memperlemah kepercayaan pada p"
+      },
+      {
+        "faktor": "Lingkungan makro dengan dolar kuat, yield tinggi, dan saham yang terkoreksi mengurangi selera risiko terhadap kripto.",
+        "arah": "turun",
+        "keyakinan": "sedang",
+        "dasar": "Indeks dolar di 107,44 (+0,41%), yield UST 10Y di 5,2% (+2,85%), Nasdaq dan S&P 500 turun sekitar 0,96% dan 0,9%, serta VIX naik 5,17% ke 17,69 — kombinasi yang tipikal menekan aset berisiko; ini diperkuat narasi bahwa klaim pengangguran AS rendah berpotensi memperpanjang siklus suku bunga tinggi."
+      },
+      {
+        "faktor": "Tekanan mekanis dari penutupan dan penjualan paksa posisi long di tengah likuiditas tipis liburan.",
+        "arah": "turun",
+        "keyakinan": "tinggi",
+        "dasar": "Pergerakan 24 jam diklasifikasikan sebagai penurunan karena posisi long ditutup, sinyal open interest menunjukkan 'likuidasi posisi beli (long)' dengan OI turun tipis 0,04%, dan data likuidasi mencatat sekitar $4,66 juta long dilikuidasi versus $0,78 juta short dalam 3,3 jam; volume candle harian baru 21% dari "
+      },
+      {
+        "faktor": "Valuasi on-chain yang sudah di bawah biaya perolehan dan munculnya pembelian di bawah memberi sedikit bantalan terhadap penurunan lebih tajam.",
+        "arah": "naik",
+        "keyakinan": "sedang",
+        "dasar": "Rasio MVRV sekitar 0,96 diklasifikasikan 'di bawah biaya perolehan', indeks Fear & Greed turun ke 12 (Ketakutan Ekstrem), dan terdapat sinyal penolakan bawah kuat di candle harian dengan wick bawah jauh lebih panjang dari badan, menandakan pembeli aktif menyerap tekanan di area rendah meskipun tren "
+      }
+    ],
+    "bagian_ditahan": [],
+    "tanda_editorial": [],
+    "teknikal": {
+      "ringkasan": "Struktur harian Bitcoin masih dalam fase turun, dengan harga berada di bawah semua EMA utama dan baru saja terkoreksi sekitar 4% dalam 24 jam terakhir. Momentum turun mulai menunjukkan tanda melemah, tetapi arus volume dan data derivatif masih menggambarkan dominasi tekanan jual akibat penutupan dan likuidasi posisi long. Ada sinyal penolakan bawah (wick panjang) yang menandakan area permintaan aktif, namun sejauh ini belum cukup kuat untuk mengubah tren turun yang sedang berjalan.",
+      "struktur": "Harga harian saat ini berada di bawah EMA20, EMA50, EMA100, dan EMA200, mengonfirmasi tren turun yang sudah terbentuk. Posisi harga yang berada di bawah EMA20 menandakan tekanan jual jangka pendek masih dominan dan setiap kenaikan sementara masih tergolong retrace dalam tren turun. Struktur tren yang diklasifikasikan sebagai 'turun' sejalan dengan level-level resistance yang kini berada cukup jauh di atas harga (sekitar area 50k–55k), sehingga kenaikan ke area tersebut masih dianggap sebagai uji ulang resistensi, bukan pembalikan. Level support terdekat di sekitar 42.5k dan 40.7k menjadi area penting di mana pembeli sebelumnya menunjukkan minat.",
+      "momentum_volume": "RSI harian di sekitar zona netral bawah (sekitar 40-an) menunjukkan momentum jual masih ada tetapi belum mencapai kondisi jenuh jual, sehingga ruang gerak ke kedua arah masih terbuka. MACD berada di wilayah negatif namun histogram positif, mengisyaratkan bahwa momentum turun mulai melemah walau tren besarnya masih bearish. Stoch RSI yang relatif tinggi (mendekati area jenuh beli) di dalam tren turun sering kali berarti kenaikan pendek bisa dimanfaatkan penjual untuk menekan harga lagi. Volume candle harian saat ini masih parsial sehingga tidak bisa disimpulkan kekuatannya, tetapi OBV yang terus mengarah turun (dihitung tanpa candle berjalan) dan sinyal 'likuidasi posisi beli (long)' pada open interest mengonfirmasi bahwa penurunan harga belakangan ini didorong arus keluar dari sisi beli (long) yang terpaksa ditutup.",
+      "konfluensi": [
+        "Harga berada di bawah EMA20, EMA50, EMA100, dan EMA200 sekaligus, menguatkan pembacaan tren turun harian.",
+        "Struktur tren diklasifikasikan sebagai 'turun' dan selaras dengan posisi harga di bawah pivot harian dan beberapa level resistance di atasnya.",
+        "OBV yang mengarah turun (tanpa memasukkan candle berjalan) konsisten dengan tekanan jual yang mendominasi dan menguatkan tren turun harga.",
+        "Sinyal derivatif 'likuidasi posisi beli (long)' (harga turun dengan open interest turun) selaras dengan OBV turun, sama-sama menunjukkan arus keluar dari posisi long yang memperkuat pergerakan turun.",
+        "ATR% dan lebar Bollinger Bands yang tinggi menandakan volatilitas besar yang sejalan dengan pergerakan turun belakangan ini, mendukung karakter tren yang agresif."
+      ],
+      "kontradiksi": [
+        "MACD yang masih negatif menandakan tren momentum turun, tetapi histogram yang positif menunjukkan pelemahan tekanan jual sehingga mengontraskan tren turun yang masih jelas di EMA.",
+        "RSI di zona netral (bukan jenuh jual) memberi ruang untuk kelanjutan turun, sementara adanya sinyal penolakan bawah (wick panjang) justru mengindikasikan minat beli yang muncul di bawah, menciptakan ketegangan antara kelanjutan tren dan potensi pantu",
+        "Stoch RSI yang relatif tinggi dalam tren turun mengisyaratkan kondisi jangka pendek yang 'agak jenuh beli', bertentangan dengan narasi penurunan tajam berkelanjutan tanpa jeda.",
+        "Sinyal penolakan bawah di candle sebelumnya (pembeli menyerap tekanan jual) bertentangan dengan berlanjutnya penurunan OBV dan sinyal long liquidation, yang menunjukkan bahwa sebagian permintaan yang sempat muncul bisa saja sudah mulai terkikis."
+      ],
+      "kualitas_tren": "kuat",
+      "pembatalan": "Pembacaan tren turun harian ini dianggap gugur jika harga mampu menutup candle harian dengan kuat di atas resistance harian terdekat sekitar 50.710,4 dan sekaligus menembus serta bertahan kembali di atas EMA20; skenario tersebut akan mengindikasikan bahwa tekanan jual utama mulai gagal mempertahankan kontrol dan struktur tren berpotensi bergeser menjadi netral atau membentuk fase pembalikan."
+    },
+    "whale": {
+      "ringkasan": "Whale dan ritel sama-sama condong long, namun ritel lebih agresif sehingga tidak terlihat pola distribusi maupun akumulasi ekstrem saat ini.\nPenurunan harga ~4% dibarengi sinyal 'likuidasi posisi beli (long)' dan penolakan bawah di candle harian, yang menunjukkan tekanan jual banyak berasal dari likuidasi long yang diserap pembeli di bawah.\nAliran taker relatif seimbang dengan bias ke buy, sehingga pergerakan turun terlihat lebih seperti pembersihan posisi long yang kepanjangan daripada jual panik masif baru.\nSecara keseluruhan, struktur tampak wajar dengan sedikit kelebihan optimisme di sisi ritel, bukan sinyal rekayasa besar yang jelas.",
+      "sinyal_palsu": [
+        {
+          "pola": "penolakan bawah daily kuat",
+          "arti": "Wick bawah yang sangat panjang dibanding badan candle mengindikasikan area bawah lebih banyak dipakai untuk menghabisi stop/likuidasi dan kemudian diserap pembeli, sehingga tembus low tidak otomatis berarti tren turun berkelanjutan.",
+          "keyakinan": "tinggi"
+        },
+        {
+          "pola": "long liquidation dengan oi turun tipis",
+          "arti": "Label 'likuidasi posisi beli (long)' dengan penurunan open interest yang sangat kecil menyiratkan sebagian gerak turun bisa merupakan sapuan likuiditas terhadap long yang terlambat, bukan masuknya gelombang short baru yang meyakinkan.",
+          "keyakinan": "sedang"
+        },
+        {
+          "pola": "ritel long lebih agresif daripada whale",
+          "arti": "Ritel yang lebih berat di sisi long saat harga turun dapat menciptakan kesan 'dip yang aman', padahal bisa juga hanya mencerminkan FOMO ritel tanpa dukungan peningkatan agresivitas whale.",
+          "keyakinan": "sedang"
+        }
+      ],
+      "posisi_whale_vs_ritel": "Whale dan ritel sama-sama net long dengan perbedaan moderat (ritel lebih agresif), sehingga saat ini lebih mirip kerumunan long ritel yang sedikit berlebihan daripada distribusi/akumulasi tajam oleh pemain besar.",
+      "tingkat_kewaspadaan": "sedang",
+      "catatan": "Perhatikan apakah ke depan whale meningkatkan long sementara ritel mulai mengurangi long (pola akumulasi yang lebih jelas) atau sebaliknya whale mengurangi long saat ritel tetap menambah (risiko distribusi ke ritel).\nKonfirmasi juga dari perubahan open interest; jika penurunan harga berikutnya disertai lonjakan OI short dan volume tanpa penolakan bawah yang kuat, maka karakter pergerakan bisa berg"
+    },
+    "outlook": {
+      "ringkasan": "Bitcoin berada dalam tren turun harian dengan harga di bawah seluruh EMA utama, sementara sentimen pasar jatuh ke 'Ketakutan Ekstrem' dan tekanan datang dari likuidasi long serta arus keluar ETF spot AS. Di sisi makro, dolar yang menguat, yield AS yang tinggi, serta eskalasi konflik AS–Israel–Iran dan tensi tarif baru AS menambah mode risk-off lintas aset. Beberapa pekan ke depan akan banyak ditentukan oleh bagaimana pasar mencerna eskalasi geopolitik ini, data inflasi AS, dan apakah support teknikal utama sekitar 42–40 ribu mampu tetap dipertahankan.",
+      "narasi_geopolitik": "Serangan baru AS dan Israel ke Iran yang diberitakan sejumlah media, disertai respons rudal dari Teheran, mendorong lonjakan harga minyak di platform lepas pantai dan memicu penurunan Bitcoin lebih dari 4% pada hari pertama 2027. Di saat yang sama, DXY naik ke 107,44 dengan kenaikan harian 0,41% dan yield UST 10Y berada di 5,2% setelah naik 2,85%, sementara Nasdaq dan S&P 500 masing-masing melemah sekitar 1% dan VIX naik 5,17% ke 17,69, menggambarkan pergeseran ke mode risk-off yang biasanya menekan aset berisiko tinggi seperti Bitcoin. Karena sebagian besar berita ini mendarat di jeda akhir pekan ketika bursa AS tutup, reaksi penuh dari ETF dan institusi berbasis AS terhadap kombinasi konflik Timur Tengah dan kondisi keuangan yang lebih ketat kemungkinan baru tercermin setelah pasar tradisional kembali buka.\n\nDi luar Timur Tengah, kebijakan tarif agresif Trump terhadap impor mobil Kanada, tembaga, serta produk seperti kabinet dapur dan meja rias, dan peringatan balasan dari Kanada, menambah lapisan ketidakpastian perdagangan global. Artikel-artikel yang menyoroti dimulainya kembali perang dagang dan lonjakan harga tembaga menggambarkan risiko tekanan biaya produksi dan gangguan rantai pasok, yang dapat membebani prospek pertumbuhan dan sentimen ekuitas. Jika pasar menafsirkan rangkaian tarif ini sebagai faktor yang memperpanjang periode kebijakan moneter ketat atau menekan laba korporasi, jalur transmisi ke Bitcoin akan lewat pelemahan indeks saham, kenaikan premi risiko, da",
+      "skenario_naik": {
+        "pemicu": [
+          "De-eskalasi konflik militer AS–Israel–Iran yang menurunkan ketidakpastian geopolitik dan menenangkan volatilitas yang tercermin di VIX",
+          "Data inflasi AS (CPI dan PCE inti) keluar sejalan atau di bawah perkiraan sehingga meredakan narasi 'siklus kenaikan suku bunga lebih panjang' yang disorot media",
+          "Arus ETF spot Bitcoin AS berkurang outflow-nya atau mulai berbalik menjadi net inflow setelah laporan kerugian $7,3 miliar pada 2026",
+          "Harga mampu kembali dan bertahan di atas pivot 48014,7 serta menembus resistance dekat 50710,4 sehingga tekanan jual jangka pendek berkurang",
+          "Indikator sentimen bergerak naik dari 'Ketakutan Ekstrem' sementara MVRV (saat ini sekitar 0,96 di bawah biaya perolehan) mulai pulih, menandakan tekanan jual paksa dan kapitulasi melemah"
+        ],
+        "kondisi": "Skenario pemulihan bertahap ini tetap terbuka selama harga bertahan di atas support 42511,6 dan tidak menembus level invalidasi naik 41289,32, sementara struktur harian mulai menstabil di sekitar atau di atas EMA20 48621,65."
+      },
+      "skenario_turun": {
+        "pemicu": [
+          "Eskalasi lanjutan konflik AS–Israel–Iran yang memicu kekhawatiran perang regional lebih luas, menjaga mode risk-off global dan mendorong pelarian ke dolar AS",
+          "Rilis CPI atau PCE inti AS di atas perkiraan yang menguatkan narasi 'siklus kenaikan suku bunga lebih panjang', mempertahankan DXY di area tinggi (sekitar 107,44) dan yield 10Y di kisaran 5,2% atau lebih",
+          "Arus keluar ETF spot Bitcoin berlanjut atau membesar setelah tahun 2026 yang diwarnai kehilangan $7,3 miliar, menandakan institusi terus mengurangi eksposur kripto",
+          "Harga gagal menembus kembali EMA20 di 48621,65 dan resistance 50710,4 sehingga setiap kenaikan jangka pendek dimanfaatkan untuk distribusi dan pembukaan short baru",
+          "Ketegangan perang dagang AS–Kanada meningkat dan kebijakan tarif tambahan memicu pelemahan lanjutan pada Nasdaq dan S&P 500 serta kenaikan VIX di atas level saat ini 17,69"
+        ],
+        "kondisi": "Skenario tekanan lanjutan dan pembersihan posisi ini dominan selama harga bertahan di bawah EMA20 48621,65 dan pivot 48014,7, dengan sentiment Fear & Greed tetap di zona 'Ketakutan Ekstrem' dan support 42511,6 mulai teruji tanpa munculnya respons beli yang kuat di on-chain maupun ETF."
+      },
+      "faktor_geopolitik": [
+        "Serangan militer AS–Israel terhadap Iran dan lonjakan minyak di perdagangan lepas pantai",
+        "Kembalinya tensi perang dagang lewat tarif baru AS atas impor Kanada dan tembaga",
+        "Kegagalan CLARITY Act di Senat AS yang mempertahankan ketidakpastian regulasi kripto",
+        "Arus keluar bersih $7,3 miliar dari ETF spot Bitcoin AS sepanjang 2026",
+        "Pernyataan Trump yang keras terhadap The Fed dan kebijakan moneter AS"
+      ],
+      "horizon": "1-2 minggu ke depan"
+    },
+    "model_used": "deepseek/deepseek-v3.2, x-ai/grok-4.3, openai/gpt-5.1, anthropic/claude-sonnet-5",
+    "generated_at": "2027-01-02T03:35:34Z",
+    "critic": {
+      "passed": true,
+      "corrections": [
+        {
+          "jenis": "sebab akibat",
+          "keparahan": "minor",
+          "bagian": "narasi utama",
+          "kutipan": "Karakter seperti ini cenderung mereda setelah posisi yang paling rapuh selesai tersapu",
+          "alasan": "Kesimpulan pola likuidasi yang tidak dinyatakan eksplisit di data, namun diturunkan wajar dari sinyal likuidasi posisi beli (long) dan OI.",
+          "dicari_di": "pergerakan 24j.jenis arti, sinyal open interest"
+        },
+        {
+          "jenis": "sebab akibat",
+          "keparahan": "minor",
+          "bagian": "narasi utama",
+          "kutipan": "Eskalasi semacam ini biasanya memicu mode penghindaran risiko...investor mengurangi eksposur ke aset berisiko tinggi seperti kripto",
+          "alasan": "Rantai kausal makro-geopolitik ke kripto adalah interpretasi analis, bukan pernyataan eksplisit di data.",
+          "dicari_di": "berita, makro"
+        },
+        {
+          "jenis": "sebab akibat",
+          "keparahan": "minor",
+          "bagian": "narasi utama",
+          "kutipan": "di tengah likuiditas tipis libur Tahun Baru",
+          "alasan": "Kondisi likuiditas tipis disimpulkan dari konteks jeda akhir pekan/libur, tidak dinyatakan eksplisit sebagai 'likuiditas tipis' di data.",
+          "dicari_di": "jendela pasar as, pendaratan sinyal"
+        }
+      ],
+      "tanda": [],
+      "dijalankan": true
+    }
+  },
+  "agen_kebijakan": {
+    "jendela": {
+      "fase": "jeda_akhir_pekan",
+      "waktu_ny": "2027-01-01 22:32 EST",
+      "bursa_as_buka": false,
+      "jam_sampai_buka": 59.0,
+      "panjang_jeda_jam": 65.5,
+      "jeda_mulai": "Jumat 16.00 EST",
+      "jeda_berjalan_jam": 6.5,
+      "dalam_jendela_rawan": true,
+      "buka_berikutnya_utc": "2027-01-04T14:30:00+00:00",
+      "tutup_berikutnya_utc": null,
+      "buka_berikutnya_wib": "Senin · 4 Jan · 21:30 WIB"
+    },
+    "kerapuhan": {
+      "skor": 1,
+      "maks": 5,
+      "tingkat": "rendah",
+      "faktor": [
+        {
+          "nama": "arus ETF keluar",
+          "keterangan": "arus ETF terakhir negatif ($32.4 juta keluar) — permintaan institusi sedang tidak menopang"
+        }
+      ]
+    },
+    "risiko_jendela": {
+      "tingkat": "sedang",
+      "fase": "jeda_akhir_pekan",
+      "dalam_jendela_rawan": true,
+      "kerapuhan": "rendah"
+    },
+    "pendaratan": {
+      "kuat": 12,
+      "kuat_di_jendela_rawan": 6,
+      "ada_yang_tertahan": true
+    }
+  },
+  "tautan_luar": [
+    {
+      "label": "Lihat Arena Pertempuran BTC",
+      "url": "https://tigorworks.github.io/crypto-battlefield/",
+      "ikon": "swords",
+      "deskripsi": ""
+    }
+  ],
+  "bot_telegram": "tmmcrypto_bot",
+  "disclaimer": "Konten ini bersifat informasional dan bukan saran investasi."
+}
